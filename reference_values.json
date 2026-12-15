@@ -1,0 +1,14 @@
+{
+  "price_mean": 5.258518676940882,
+  "response_mean": 8.376038853036277,
+  "response_q1": 4.294455570566598,
+  "response_q3": 11.996258620940727,
+  "response_lower_fence": -7.258249004994596,
+  "response_upper_fence": 23.548963196501923,
+  "response_clip_lower": 0.0,
+  "response_clip_upper": 23.548963196501923,
+  "response_median_after_clip": 8.127945310901161,
+  "n_modification_rows": 7932,
+  "n_communication_rows": 10818,
+  "source": "Computed from the full training modification and communication files using the notebook's exact cleaning steps (cells 16-20, 24, 28)."
+}
