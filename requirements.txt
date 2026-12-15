@@ -1,10 +1,6 @@
 streamlit
-pandas
-numpy
-joblib
-# IMPORTANT: pin scikit-learn to the exact version used in your notebook, e.g.
-# scikit-learn==1.9.0   (run: pip show scikit-learn)
-scikit-learn
-# Only needed if your final_model is XGBoost / LightGBM (it looks like RF or LR, so you can skip these)
-# xgboost
-# lightgbm
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+joblib==1.6.0
+scikit-learn==1.9.0
