@@ -1,0 +1,3135 @@
+booking_id,room_type,booking_channel,deposit_policy,lead_time_days
+BKG-0001,Deluxe,OTA,Pay at hotel,102
+BKG-0002,Deluxe,OTA,Non-refundable,44
+BKG-0003,Deluxe,Walk-in,Flexible,17
+BKG-0004,Deluxe,OTA,Flexible,167
+BKG-0005,Suite,Corporate,Pay at hotel,11
+BKG-0006,Standard,Corporate,Flexible,195
+BKG-0007,Standard,Corporate,Non-refundable,179
+BKG-0008,Standard,Direct,Flexible,79
+BKG-0009,Deluxe,Direct,Non-refundable,136
+BKG-0010,Deluxe,Walk-in,Non-refundable,147
+BKG-0011,Standard,Corporate,Non-refundable,193
+BKG-0012,Suite,Direct,Flexible,44
+BKG-0013,Deluxe,Walk-in,Non-refundable,225
+BKG-0014,Suite,Direct,Non-refundable,149
+BKG-0015,Suite,OTA,,17
+BKG-0016,Suite,Direct,Non-refundable,198
+BKG-0017,Standard,OTA,Non-refundable,18
+BKG-0018,Standard,Walk-in,Non-refundable,119
+BKG-0019,Suite,Direct,Pay at hotel,130
+BKG-0020,Standard,OTA,Flexible,83
+BKG-0021,Standard,Direct,Flexible,174
+BKG-0022,Suite,Walk-in,Pay at hotel,169
+BKG-0023,Deluxe,Walk-in,Flexible,46
+BKG-0024,Suite,Direct,Flexible,136
+BKG-0025,Suite,Corporate,Non-refundable,5
+BKG-0026,Deluxe,Direct,Flexible,5
+BKG-0027,Deluxe,Corporate,Flexible,115
+BKG-0028,Deluxe,Direct,Flexible,147
+BKG-0029,Deluxe,Walk-in,Flexible,174
+BKG-0030,Suite,OTA,Pay at hotel,11
+BKG-0031,Standard,OTA,Flexible,150
+BKG-0032,Deluxe,Direct,Pay at hotel,115
+BKG-0033,Standard,Direct,Non-refundable,224
+BKG-0034,Suite,Direct,Flexible,28
+BKG-0035,Standard,Corporate,Flexible,161
+BKG-0036,Suite,OTA,Non-refundable,57
+BKG-0037,Deluxe,OTA,Non-refundable,83
+BKG-0038,Standard,OTA,Non-refundable,219
+BKG-0039,Suite,Walk-in,Pay at hotel,21
+BKG-0040,Suite,OTA,Pay at hotel,138
+BKG-0041,Suite,OTA,Flexible,195
+BKG-0042,Standard,OTA,Flexible,27
+BKG-0043,Suite,Direct,Pay at hotel,25
+BKG-0044,Suite,Corporate,Pay at hotel,33
+BKG-0045,Deluxe,Direct,Pay at hotel,217
+BKG-0046,Suite,Direct,Non-refundable,82
+BKG-0047,Standard,Walk-in,Flexible,100
+BKG-0048,Standard,Corporate,Non-refundable,148
+BKG-0049,Standard,OTA,Flexible,109
+BKG-0050,Standard,OTA,Non-refundable,36
+BKG-0051,Standard,Corporate,Non-refundable,49
+BKG-0052,Suite,Corporate,Pay at hotel,228
+BKG-0053,Suite,Corporate,Flexible,200
+BKG-0054,Standard,OTA,Pay at hotel,123
+BKG-0055,Standard,Walk-in,Non-refundable,229
+BKG-0056,Standard,Corporate,Flexible,125
+BKG-0057,Suite,Direct,Flexible,50
+BKG-0058,Suite,Corporate,Flexible,182
+BKG-0059,Suite,OTA,Non-refundable,208
+BKG-0060,Deluxe,Walk-in,Flexible,36
+BKG-0061,Standard,Direct,Flexible,31
+BKG-0062,Suite,Direct,Non-refundable,39
+BKG-0063,Suite,OTA,Non-refundable,142
+BKG-0064,Deluxe,Corporate,Non-refundable,212
+BKG-0065,Deluxe,OTA,Flexible,167
+BKG-0066,Suite,Corporate,Pay at hotel,217
+BKG-0067,Deluxe,OTA,Flexible,20
+BKG-0068,Suite,Corporate,Pay at hotel,170
+BKG-0069,Deluxe,Corporate,Flexible,18
+BKG-0070,Standard,Walk-in,Flexible,194
+BKG-0071,Deluxe,Direct,Flexible,30
+BKG-0072,Suite,Direct,Non-refundable,194
+BKG-0073,Deluxe,Direct,Pay at hotel,6
+BKG-0074,Suite,OTA,Non-refundable,93
+BKG-0075,Deluxe,OTA,Pay at hotel,214
+BKG-0076,Suite,Walk-in,Pay at hotel,169
+BKG-0077,Suite,Walk-in,Pay at hotel,45
+BKG-0078,Suite,OTA,Non-refundable,213
+BKG-0079,Suite,Walk-in,Flexible,166
+BKG-0080,Standard,Direct,Flexible,40
+BKG-0081,Suite,Direct,Flexible,158
+BKG-0082,Suite,OTA,Flexible,136
+BKG-0083,Standard,Direct,Pay at hotel,47
+BKG-0084,Standard,Walk-in,Non-refundable,60
+BKG-0085,Deluxe,Walk-in,Flexible,44
+BKG-0086,Suite,Direct,Pay at hotel,25
+BKG-0087,Deluxe,Direct,Flexible,160
+BKG-0088,Deluxe,Corporate,Non-refundable,188
+BKG-0089,Deluxe,OTA,Non-refundable,223
+BKG-0090,Suite,OTA,Pay at hotel,21
+BKG-0091,Standard,Walk-in,Non-refundable,192
+BKG-0092,Deluxe,OTA,Pay at hotel,29
+BKG-0093,Standard,Corporate,Non-refundable,190
+BKG-0094,Suite,Corporate,Non-refundable,128
+BKG-0095,Deluxe,OTA,Pay at hotel,167
+BKG-0096,Suite,Corporate,Non-refundable,184
+BKG-0097,Deluxe,Walk-in,Pay at hotel,172
+BKG-0098,Deluxe,Direct,Flexible,220
+BKG-0099,Standard,Direct,Non-refundable,86
+BKG-0100,Suite,Direct,Non-refundable,58
+BKG-0101,Deluxe,OTA,Non-refundable,198
+BKG-0102,Deluxe,Corporate,Non-refundable,118
+BKG-0103,Deluxe,Corporate,Pay at hotel,118
+BKG-0104,Standard,Direct,Flexible,29
+BKG-0105,Standard,Corporate,Non-refundable,68
+BKG-0106,Deluxe,OTA,Non-refundable,179
+BKG-0107,Suite,Corporate,Pay at hotel,6
+BKG-0108,Standard,Corporate,Pay at hotel,85
+BKG-0109,Deluxe,Direct,Flexible,171
+BKG-0110,Suite,Direct,Non-refundable,15
+BKG-0111,Deluxe,Walk-in,Pay at hotel,162
+BKG-0112,Deluxe,OTA,Non-refundable,182
+BKG-0113,Deluxe,Corporate,Flexible,206
+BKG-0114,Deluxe,Corporate,Non-refundable,168
+BKG-0115,Deluxe,Walk-in,Non-refundable,12
+BKG-0116,Deluxe,Walk-in,Flexible,197
+BKG-0117,Deluxe,Direct,Non-refundable,89
+BKG-0118,Suite,Direct,Flexible,87
+BKG-0119,Suite,Walk-in,,168
+BKG-0120,Deluxe,Walk-in,Non-refundable,121
+BKG-0121,Suite,Walk-in,Non-refundable,222
+BKG-0122,Deluxe,Corporate,Flexible,41
+BKG-0123,Deluxe,Walk-in,Pay at hotel,239
+BKG-0124,Standard,OTA,Pay at hotel,16
+BKG-0125,Suite,Walk-in,Pay at hotel,202
+BKG-0126,Standard,Direct,Flexible,49
+BKG-0127,Deluxe,Walk-in,Pay at hotel,6
+BKG-0128,Standard,OTA,Pay at hotel,79
+BKG-0129,Suite,Walk-in,Non-refundable,106
+BKG-0130,Standard,Walk-in,Non-refundable,183
+BKG-0131,Suite,OTA,Flexible,86
+BKG-0132,Suite,Walk-in,Non-refundable,89
+BKG-0133,Suite,Corporate,Pay at hotel,21
+BKG-0134,Suite,Corporate,Pay at hotel,33
+BKG-0135,Suite,Walk-in,Pay at hotel,50
+BKG-0136,Standard,Walk-in,Non-refundable,45
+BKG-0137,Standard,Walk-in,Pay at hotel,9
+BKG-0138,Suite,Walk-in,Non-refundable,56
+BKG-0139,Deluxe,OTA,,81
+BKG-0140,Suite,Walk-in,Pay at hotel,200
+BKG-0141,Standard,Walk-in,Non-refundable,66
+BKG-0142,Suite,Walk-in,Flexible,199
+BKG-0143,Deluxe,Corporate,Pay at hotel,74
+BKG-0144,Suite,OTA,Flexible,65
+BKG-0145,Suite,Direct,Non-refundable,37
+BKG-0146,Standard,Corporate,Flexible,223
+BKG-0147,Standard,OTA,Pay at hotel,61
+BKG-0148,Deluxe,Direct,Flexible,159
+BKG-0149,Suite,Corporate,Flexible,186
+BKG-0150,Deluxe,Direct,Pay at hotel,34
+BKG-0151,Deluxe,Corporate,Flexible,68
+BKG-0152,Suite,Direct,Flexible,116
+BKG-0153,Suite,Walk-in,Non-refundable,153
+BKG-0154,Suite,OTA,Pay at hotel,124
+BKG-0155,Suite,OTA,Flexible,76
+BKG-0156,Deluxe,Walk-in,Non-refundable,225
+BKG-0157,Deluxe,Direct,Pay at hotel,151
+BKG-0158,Deluxe,Walk-in,Non-refundable,18
+BKG-0159,Standard,OTA,Non-refundable,183
+BKG-0160,Deluxe,Corporate,Non-refundable,111
+BKG-0161,Suite,OTA,Flexible,79
+BKG-0162,Deluxe,Corporate,Non-refundable,136
+BKG-0163,Deluxe,Corporate,Pay at hotel,71
+BKG-0164,Deluxe,Direct,Flexible,126
+BKG-0165,Standard,Direct,Pay at hotel,106
+BKG-0166,Standard,Corporate,Flexible,163
+BKG-0167,Standard,Walk-in,Flexible,142
+BKG-0168,Deluxe,OTA,Non-refundable,79
+BKG-0169,Deluxe,Walk-in,Non-refundable,156
+BKG-0170,Suite,OTA,Flexible,238
+BKG-0171,Deluxe,Corporate,Pay at hotel,107
+BKG-0172,Standard,OTA,Pay at hotel,149
+BKG-0173,Suite,Direct,Pay at hotel,68
+BKG-0174,Suite,Corporate,,90
+BKG-0175,Deluxe,OTA,Non-refundable,54
+BKG-0176,Suite,Walk-in,Pay at hotel,216
+BKG-0177,Deluxe,Corporate,Non-refundable,132
+BKG-0178,Standard,OTA,Flexible,93
+BKG-0179,Standard,Direct,Pay at hotel,218
+BKG-0180,Suite,Direct,Non-refundable,119
+BKG-0181,Standard,Walk-in,Pay at hotel,182
+BKG-0182,Standard,Walk-in,Pay at hotel,240
+BKG-0183,Deluxe,Direct,Pay at hotel,1
+BKG-0184,Deluxe,Corporate,Pay at hotel,188
+BKG-0185,Standard,OTA,Flexible,73
+BKG-0186,Deluxe,Corporate,Pay at hotel,94
+BKG-0187,Deluxe,Corporate,Pay at hotel,110
+BKG-0188,Standard,Walk-in,Pay at hotel,194
+BKG-0189,Standard,Corporate,Pay at hotel,55
+BKG-0190,Deluxe,Corporate,Non-refundable,158
+BKG-0191,Deluxe,Direct,Flexible,108
+BKG-0192,Deluxe,Walk-in,Pay at hotel,55
+BKG-0193,Deluxe,Walk-in,Pay at hotel,211
+BKG-0194,Suite,Walk-in,Pay at hotel,189
+BKG-0195,Deluxe,Direct,Non-refundable,237
+BKG-0196,Standard,Corporate,Flexible,94
+BKG-0197,Suite,Walk-in,Non-refundable,209
+BKG-0198,Deluxe,Corporate,Non-refundable,116
+BKG-0199,Standard,Corporate,Flexible,21
+BKG-0200,Standard,OTA,Flexible,18
+BKG-0201,Deluxe,OTA,Flexible,41
+BKG-0202,Deluxe,Direct,Pay at hotel,231
+BKG-0203,Suite,Direct,Non-refundable,222
+BKG-0204,Standard,Direct,Flexible,18
+BKG-0205,Suite,Walk-in,Non-refundable,177
+BKG-0206,Deluxe,Walk-in,Pay at hotel,98
+BKG-0207,Standard,Direct,Flexible,191
+BKG-0208,Deluxe,Corporate,Pay at hotel,10
+BKG-0209,Deluxe,Corporate,Pay at hotel,123
+BKG-0210,Suite,Direct,Non-refundable,194
+BKG-0211,Deluxe,Corporate,Non-refundable,128
+BKG-0212,Deluxe,OTA,Non-refundable,205
+BKG-0213,Deluxe,Walk-in,Flexible,149
+BKG-0214,Suite,Direct,Non-refundable,240
+BKG-0215,Deluxe,Corporate,Flexible,205
+BKG-0216,Deluxe,Direct,Pay at hotel,149
+BKG-0217,Deluxe,Corporate,Flexible,2
+BKG-0218,Standard,OTA,Flexible,229
+BKG-0219,Standard,Direct,Flexible,193
+BKG-0220,Standard,Direct,Pay at hotel,210
+BKG-0221,Standard,Direct,Flexible,19
+BKG-0222,Deluxe,Walk-in,Flexible,70
+BKG-0223,Standard,Corporate,Flexible,162
+BKG-0224,Deluxe,Direct,Non-refundable,234
+BKG-0225,Standard,Direct,Pay at hotel,109
+BKG-0226,Suite,Corporate,Pay at hotel,131
+BKG-0227,Suite,Walk-in,Pay at hotel,233
+BKG-0228,Deluxe,Corporate,Non-refundable,239
+BKG-0229,Deluxe,Walk-in,,13
+BKG-0230,Standard,OTA,Pay at hotel,36
+BKG-0231,Standard,Walk-in,Pay at hotel,193
+BKG-0232,Suite,Direct,Non-refundable,18
+BKG-0233,Deluxe,Corporate,Non-refundable,188
+BKG-0234,Standard,OTA,Non-refundable,105
+BKG-0235,Deluxe,Direct,Pay at hotel,25
+BKG-0236,Standard,Direct,Pay at hotel,91
+BKG-0237,Suite,Corporate,Non-refundable,237
+BKG-0238,Deluxe,Direct,Pay at hotel,40
+BKG-0239,Standard,Corporate,Non-refundable,82
+BKG-0240,Deluxe,Direct,Non-refundable,155
+BKG-0241,Suite,Corporate,Flexible,172
+BKG-0242,Standard,Direct,Pay at hotel,105
+BKG-0243,Deluxe,OTA,Pay at hotel,124
+BKG-0244,Suite,Corporate,Non-refundable,99
+BKG-0245,Standard,Walk-in,Flexible,128
+BKG-0246,Deluxe,Walk-in,Pay at hotel,63
+BKG-0247,Suite,Direct,Flexible,111
+BKG-0248,Standard,Walk-in,Non-refundable,99
+BKG-0249,Suite,Walk-in,Non-refundable,152
+BKG-0250,Suite,Walk-in,Flexible,227
+BKG-0251,Suite,OTA,Non-refundable,119
+BKG-0252,Suite,Corporate,Pay at hotel,206
+BKG-0253,Suite,OTA,Pay at hotel,60
+BKG-0254,Standard,Walk-in,Pay at hotel,44
+BKG-0255,Standard,Walk-in,Non-refundable,32
+BKG-0256,Suite,Corporate,Pay at hotel,49
+BKG-0257,Deluxe,Corporate,Pay at hotel,237
+BKG-0258,Suite,Walk-in,Flexible,123
+BKG-0259,Suite,Direct,,190
+BKG-0260,Suite,Walk-in,Pay at hotel,118
+BKG-0261,Deluxe,Walk-in,Non-refundable,85
+BKG-0262,Deluxe,OTA,Non-refundable,226
+BKG-0263,Suite,Corporate,Non-refundable,231
+BKG-0264,Deluxe,OTA,Pay at hotel,104
+BKG-0265,Standard,Corporate,Non-refundable,79
+BKG-0266,Deluxe,Direct,Non-refundable,117
+BKG-0267,Suite,Direct,Pay at hotel,181
+BKG-0268,Suite,OTA,Flexible,186
+BKG-0269,Suite,Direct,Non-refundable,84
+BKG-0270,Deluxe,OTA,Flexible,79
+BKG-0271,Standard,OTA,Non-refundable,219
+BKG-0272,Standard,OTA,Non-refundable,157
+BKG-0273,Deluxe,Corporate,Flexible,9
+BKG-0274,Deluxe,Walk-in,Non-refundable,169
+BKG-0275,Deluxe,Direct,Non-refundable,126
+BKG-0276,Standard,Walk-in,Flexible,118
+BKG-0277,Deluxe,OTA,Non-refundable,33
+BKG-0278,Suite,Corporate,Flexible,19
+BKG-0279,Deluxe,Direct,Non-refundable,71
+BKG-0280,Standard,Corporate,Non-refundable,8
+BKG-0281,Deluxe,OTA,Non-refundable,197
+BKG-0282,Standard,Corporate,Flexible,184
+BKG-0283,Deluxe,OTA,Pay at hotel,236
+BKG-0284,Suite,OTA,Flexible,46
+BKG-0285,Suite,Walk-in,Pay at hotel,101
+BKG-0286,Standard,OTA,Non-refundable,176
+BKG-0287,Suite,Walk-in,Non-refundable,21
+BKG-0288,Deluxe,Corporate,Pay at hotel,7
+BKG-0289,Standard,OTA,Flexible,196
+BKG-0290,Suite,OTA,Pay at hotel,119
+BKG-0291,Deluxe,OTA,Pay at hotel,0
+BKG-0292,Deluxe,Corporate,Non-refundable,127
+BKG-0293,Suite,Corporate,Non-refundable,185
+BKG-0294,Suite,Walk-in,Flexible,30
+BKG-0295,Suite,Walk-in,Non-refundable,71
+BKG-0296,Suite,Direct,Pay at hotel,237
+BKG-0297,Deluxe,Walk-in,Pay at hotel,158
+BKG-0298,Deluxe,OTA,Flexible,89
+BKG-0299,Standard,Corporate,Flexible,148
+BKG-0300,Standard,Corporate,Flexible,53
+BKG-0301,Standard,Walk-in,Flexible,40
+BKG-0302,Deluxe,Corporate,Pay at hotel,9
+BKG-0303,Suite,OTA,Pay at hotel,10
+BKG-0304,Suite,Corporate,Non-refundable,162
+BKG-0305,Standard,Corporate,Flexible,68
+BKG-0306,Suite,Direct,Non-refundable,223
+BKG-0307,Suite,Walk-in,Flexible,178
+BKG-0308,Suite,OTA,Non-refundable,207
+BKG-0309,Standard,Walk-in,Non-refundable,225
+BKG-0310,Standard,Walk-in,Pay at hotel,219
+BKG-0311,Suite,Direct,Flexible,50
+BKG-0312,Standard,Corporate,Non-refundable,174
+BKG-0313,Deluxe,Walk-in,Pay at hotel,165
+BKG-0314,Deluxe,Walk-in,Pay at hotel,87
+BKG-0315,Deluxe,Direct,Flexible,45
+BKG-0316,Deluxe,OTA,Flexible,140
+BKG-0317,Standard,Direct,Pay at hotel,108
+BKG-0318,Deluxe,Corporate,Pay at hotel,157
+BKG-0319,Deluxe,Corporate,Pay at hotel,45
+BKG-0320,Suite,OTA,Pay at hotel,211
+BKG-0321,Standard,Corporate,Non-refundable,171
+BKG-0322,Suite,Corporate,Non-refundable,136
+BKG-0323,Standard,Direct,Pay at hotel,9
+BKG-0324,Standard,Corporate,Non-refundable,62
+BKG-0325,Standard,OTA,Flexible,239
+BKG-0326,Standard,Direct,Pay at hotel,186
+BKG-0327,Suite,OTA,Flexible,176
+BKG-0328,Deluxe,Corporate,Flexible,90
+BKG-0329,Standard,OTA,Flexible,157
+BKG-0330,Standard,Corporate,Pay at hotel,177
+BKG-0331,Standard,Walk-in,Non-refundable,102
+BKG-0332,Standard,Corporate,Pay at hotel,41
+BKG-0333,Standard,OTA,Pay at hotel,17
+BKG-0334,Deluxe,Direct,Pay at hotel,27
+BKG-0335,Standard,Corporate,Pay at hotel,106
+BKG-0336,Standard,Walk-in,Pay at hotel,219
+BKG-0337,Suite,Walk-in,Non-refundable,197
+BKG-0338,Deluxe,Corporate,Flexible,122
+BKG-0339,Standard,Corporate,Flexible,140
+BKG-0340,Deluxe,Walk-in,Non-refundable,136
+BKG-0341,Deluxe,OTA,Non-refundable,179
+BKG-0342,Standard,OTA,Non-refundable,178
+BKG-0343,Deluxe,OTA,Pay at hotel,63
+BKG-0344,Deluxe,Direct,Pay at hotel,196
+BKG-0345,Deluxe,Direct,Flexible,143
+BKG-0346,Suite,Walk-in,Non-refundable,203
+BKG-0347,Suite,Walk-in,Pay at hotel,177
+BKG-0348,Deluxe,Walk-in,Pay at hotel,160
+BKG-0349,Standard,Direct,Flexible,208
+BKG-0350,Deluxe,Corporate,Flexible,66
+BKG-0351,Deluxe,OTA,Pay at hotel,221
+BKG-0352,Deluxe,Walk-in,Pay at hotel,195
+BKG-0353,Standard,Corporate,Non-refundable,227
+BKG-0354,Suite,Corporate,Flexible,32
+BKG-0355,Deluxe,Corporate,Pay at hotel,131
+BKG-0356,Suite,Corporate,Non-refundable,204
+BKG-0357,Deluxe,Corporate,Flexible,205
+BKG-0358,Deluxe,OTA,Flexible,182
+BKG-0359,Deluxe,Direct,Pay at hotel,79
+BKG-0360,Deluxe,Corporate,Non-refundable,151
+BKG-0361,Deluxe,Walk-in,Non-refundable,51
+BKG-0362,Deluxe,OTA,Pay at hotel,132
+BKG-0363,Suite,OTA,Non-refundable,198
+BKG-0364,Deluxe,Walk-in,Non-refundable,173
+BKG-0365,Standard,Walk-in,Non-refundable,186
+BKG-0366,Deluxe,Walk-in,Pay at hotel,12
+BKG-0367,Suite,Corporate,Flexible,74
+BKG-0368,Standard,Direct,Pay at hotel,178
+BKG-0369,Deluxe,Corporate,Non-refundable,130
+BKG-0370,Deluxe,Corporate,Pay at hotel,197
+BKG-0371,Suite,OTA,Flexible,27
+BKG-0372,Deluxe,OTA,Non-refundable,229
+BKG-0373,Deluxe,Corporate,Flexible,136
+BKG-0374,Suite,Direct,Flexible,63
+BKG-0375,Suite,Corporate,,234
+BKG-0376,Deluxe,Walk-in,Non-refundable,144
+BKG-0377,Suite,Direct,Non-refundable,141
+BKG-0378,Deluxe,Corporate,Non-refundable,115
+BKG-0379,Suite,Walk-in,Flexible,154
+BKG-0380,Suite,Corporate,Pay at hotel,224
+BKG-0381,Deluxe,Walk-in,Flexible,77
+BKG-0382,Standard,Direct,Pay at hotel,106
+BKG-0383,Deluxe,OTA,Flexible,142
+BKG-0384,Standard,Corporate,Flexible,189
+BKG-0385,Standard,Direct,Flexible,194
+BKG-0386,Suite,Corporate,Pay at hotel,208
+BKG-0387,Deluxe,Corporate,Non-refundable,152
+BKG-0388,Deluxe,Walk-in,Flexible,69
+BKG-0389,Deluxe,OTA,Non-refundable,89
+BKG-0390,Standard,Corporate,Flexible,78
+BKG-0391,Deluxe,Walk-in,Pay at hotel,27
+BKG-0392,Deluxe,Corporate,Pay at hotel,72
+BKG-0393,Suite,Corporate,Flexible,108
+BKG-0394,Deluxe,OTA,Flexible,215
+BKG-0395,Deluxe,Walk-in,Non-refundable,97
+BKG-0396,Deluxe,Walk-in,Pay at hotel,82
+BKG-0397,Deluxe,Corporate,Pay at hotel,9
+BKG-0398,Standard,Direct,Pay at hotel,84
+BKG-0399,Suite,OTA,Pay at hotel,45
+BKG-0400,Deluxe,Direct,Flexible,22
+BKG-0401,Deluxe,Corporate,Non-refundable,59
+BKG-0402,Suite,Walk-in,Flexible,170
+BKG-0403,Deluxe,Walk-in,Pay at hotel,103
+BKG-0404,Suite,OTA,Non-refundable,194
+BKG-0405,Suite,Corporate,Non-refundable,169
+BKG-0406,Standard,Walk-in,Non-refundable,153
+BKG-0407,Deluxe,OTA,Pay at hotel,107
+BKG-0408,Deluxe,Corporate,Non-refundable,7
+BKG-0409,Standard,Direct,Non-refundable,34
+BKG-0410,Standard,Direct,Non-refundable,0
+BKG-0411,Deluxe,OTA,Pay at hotel,2
+BKG-0412,Standard,Corporate,Flexible,153
+BKG-0413,Deluxe,OTA,Pay at hotel,85
+BKG-0414,Suite,Direct,Flexible,155
+BKG-0415,Standard,OTA,Pay at hotel,131
+BKG-0416,Standard,Walk-in,Pay at hotel,172
+BKG-0417,Standard,OTA,Pay at hotel,117
+BKG-0418,Standard,Corporate,Pay at hotel,197
+BKG-0419,Standard,OTA,Pay at hotel,105
+BKG-0420,Suite,Corporate,Non-refundable,233
+BKG-0421,Suite,OTA,Flexible,74
+BKG-0422,Deluxe,Walk-in,Flexible,80
+BKG-0423,Standard,Corporate,Pay at hotel,14
+BKG-0424,Standard,Direct,Pay at hotel,73
+BKG-0425,Deluxe,Direct,Non-refundable,191
+BKG-0426,Suite,Corporate,Pay at hotel,224
+BKG-0427,Suite,OTA,Non-refundable,83
+BKG-0428,Deluxe,Direct,Non-refundable,138
+BKG-0429,Suite,Corporate,,145
+BKG-0430,Deluxe,Corporate,Flexible,49
+BKG-0431,Deluxe,Walk-in,Pay at hotel,74
+BKG-0432,Suite,OTA,,107
+BKG-0433,Suite,Corporate,Pay at hotel,206
+BKG-0434,Deluxe,Direct,Flexible,119
+BKG-0435,Suite,Direct,,164
+BKG-0436,Standard,Walk-in,Pay at hotel,99
+BKG-0437,Suite,Direct,Flexible,48
+BKG-0438,Standard,Corporate,Flexible,70
+BKG-0439,Deluxe,Corporate,Non-refundable,82
+BKG-0440,Standard,Direct,Non-refundable,220
+BKG-0441,Suite,Direct,Pay at hotel,169
+BKG-0442,Standard,OTA,Non-refundable,103
+BKG-0443,Deluxe,Walk-in,Pay at hotel,47
+BKG-0444,Deluxe,OTA,Non-refundable,94
+BKG-0445,Standard,Walk-in,Pay at hotel,9
+BKG-0446,Suite,Direct,Non-refundable,138
+BKG-0447,Standard,Corporate,Flexible,149
+BKG-0448,Standard,Corporate,Pay at hotel,184
+BKG-0449,Deluxe,Corporate,Flexible,172
+BKG-0450,Deluxe,OTA,Non-refundable,51
+BKG-0451,Deluxe,OTA,Pay at hotel,66
+BKG-0452,Standard,Direct,Flexible,221
+BKG-0453,Standard,Corporate,Non-refundable,117
+BKG-0454,Deluxe,OTA,Non-refundable,28
+BKG-0455,Standard,Walk-in,Non-refundable,43
+BKG-0456,Deluxe,OTA,Flexible,217
+BKG-0457,Deluxe,Direct,Flexible,15
+BKG-0458,Suite,Walk-in,Pay at hotel,102
+BKG-0459,Standard,Walk-in,Flexible,22
+BKG-0460,Deluxe,Direct,Flexible,49
+BKG-0461,Deluxe,OTA,Non-refundable,238
+BKG-0462,Suite,Direct,Pay at hotel,86
+BKG-0463,Suite,Direct,Non-refundable,0
+BKG-0464,Suite,OTA,Non-refundable,240
+BKG-0465,Deluxe,Walk-in,Flexible,130
+BKG-0466,Deluxe,Direct,Pay at hotel,40
+BKG-0467,Suite,OTA,Pay at hotel,27
+BKG-0468,Standard,Walk-in,Flexible,166
+BKG-0469,Suite,Direct,Flexible,22
+BKG-0470,Suite,OTA,Flexible,5
+BKG-0471,Standard,Direct,Non-refundable,50
+BKG-0472,Standard,OTA,Pay at hotel,7
+BKG-0473,Standard,Direct,Pay at hotel,66
+BKG-0474,Deluxe,Corporate,Pay at hotel,73
+BKG-0475,Deluxe,OTA,Flexible,221
+BKG-0476,Standard,Direct,Non-refundable,182
+BKG-0477,Suite,OTA,Flexible,140
+BKG-0478,Suite,OTA,Pay at hotel,226
+BKG-0479,Standard,Corporate,Flexible,70
+BKG-0480,Standard,Corporate,Pay at hotel,47
+BKG-0481,Suite,Walk-in,Flexible,145
+BKG-0482,Standard,Direct,Non-refundable,131
+BKG-0483,Deluxe,OTA,Flexible,201
+BKG-0484,Standard,Corporate,Non-refundable,101
+BKG-0485,Suite,Corporate,Non-refundable,52
+BKG-0486,Standard,Walk-in,Non-refundable,211
+BKG-0487,Suite,OTA,Flexible,102
+BKG-0488,Suite,OTA,Non-refundable,219
+BKG-0489,Standard,Direct,Pay at hotel,215
+BKG-0490,Standard,OTA,Pay at hotel,48
+BKG-0491,Standard,Corporate,Non-refundable,222
+BKG-0492,Suite,Direct,Pay at hotel,14
+BKG-0493,Standard,Direct,Flexible,240
+BKG-0494,Suite,Direct,Pay at hotel,107
+BKG-0495,Deluxe,OTA,Flexible,214
+BKG-0496,Standard,Corporate,Non-refundable,140
+BKG-0497,Suite,Walk-in,Non-refundable,194
+BKG-0498,Suite,Direct,Non-refundable,136
+BKG-0499,Suite,OTA,Flexible,94
+BKG-0500,Suite,Walk-in,Pay at hotel,136
+BKG-0501,Deluxe,Walk-in,Non-refundable,234
+BKG-0502,Deluxe,OTA,Non-refundable,209
+BKG-0503,Deluxe,Direct,Flexible,143
+BKG-0504,Deluxe,Corporate,Pay at hotel,72
+BKG-0505,Standard,Direct,Pay at hotel,149
+BKG-0506,Suite,Direct,Non-refundable,173
+BKG-0507,Deluxe,Direct,,130
+BKG-0508,Deluxe,Walk-in,Pay at hotel,200
+BKG-0509,Standard,OTA,Flexible,101
+BKG-0510,Deluxe,Walk-in,Non-refundable,105
+BKG-0511,Deluxe,Walk-in,Pay at hotel,206
+BKG-0512,Suite,Corporate,Flexible,78
+BKG-0513,Suite,Corporate,Flexible,137
+BKG-0514,Deluxe,Corporate,Non-refundable,85
+BKG-0515,Standard,Corporate,Non-refundable,206
+BKG-0516,Deluxe,OTA,Non-refundable,228
+BKG-0517,Standard,Corporate,Flexible,106
+BKG-0518,Deluxe,Walk-in,Non-refundable,71
+BKG-0519,Suite,Walk-in,Pay at hotel,26
+BKG-0520,Deluxe,Corporate,Flexible,67
+BKG-0521,Deluxe,Direct,Pay at hotel,235
+BKG-0522,Deluxe,Corporate,Non-refundable,208
+BKG-0523,Suite,Corporate,Non-refundable,125
+BKG-0524,Suite,OTA,Flexible,188
+BKG-0525,Deluxe,Walk-in,Flexible,173
+BKG-0526,Standard,Direct,Pay at hotel,34
+BKG-0527,Deluxe,Walk-in,Pay at hotel,125
+BKG-0528,Deluxe,Walk-in,Flexible,177
+BKG-0529,Suite,Direct,Pay at hotel,122
+BKG-0530,Standard,Direct,Flexible,230
+BKG-0531,Deluxe,Walk-in,Pay at hotel,221
+BKG-0532,Deluxe,OTA,Non-refundable,156
+BKG-0533,Suite,Corporate,Flexible,97
+BKG-0534,Standard,OTA,Pay at hotel,160
+BKG-0535,Deluxe,Walk-in,Non-refundable,206
+BKG-0536,Suite,Direct,Flexible,198
+BKG-0537,Suite,Direct,Non-refundable,133
+BKG-0538,Suite,Walk-in,Flexible,191
+BKG-0539,Suite,Direct,Flexible,26
+BKG-0540,Suite,Walk-in,Pay at hotel,159
+BKG-0541,Suite,Corporate,Pay at hotel,189
+BKG-0542,Suite,Direct,Non-refundable,84
+BKG-0543,Deluxe,OTA,,75
+BKG-0544,Standard,Walk-in,Non-refundable,148
+BKG-0545,Deluxe,Direct,,165
+BKG-0546,Deluxe,Corporate,Pay at hotel,146
+BKG-0547,Deluxe,Corporate,Pay at hotel,63
+BKG-0548,Suite,Corporate,Flexible,204
+BKG-0549,Deluxe,Walk-in,Non-refundable,161
+BKG-0550,Deluxe,Direct,Pay at hotel,28
+BKG-0551,Standard,Corporate,Pay at hotel,63
+BKG-0552,Suite,Direct,Flexible,142
+BKG-0553,Deluxe,Walk-in,Non-refundable,47
+BKG-0554,Suite,Direct,Pay at hotel,121
+BKG-0555,Suite,Corporate,Non-refundable,209
+BKG-0556,Standard,OTA,Pay at hotel,159
+BKG-0557,Deluxe,Walk-in,Non-refundable,90
+BKG-0558,Standard,Walk-in,Non-refundable,31
+BKG-0559,Suite,Corporate,Non-refundable,111
+BKG-0560,Suite,OTA,Pay at hotel,64
+BKG-0561,Suite,Corporate,Pay at hotel,209
+BKG-0562,Standard,Direct,Non-refundable,125
+BKG-0563,Deluxe,OTA,Non-refundable,6
+BKG-0564,Standard,Corporate,Flexible,145
+BKG-0565,Suite,Corporate,Non-refundable,137
+BKG-0566,Standard,Direct,Non-refundable,17
+BKG-0567,Deluxe,Corporate,Pay at hotel,62
+BKG-0568,Standard,Corporate,Flexible,111
+BKG-0569,Deluxe,Walk-in,Flexible,109
+BKG-0570,Suite,Corporate,Pay at hotel,178
+BKG-0571,Standard,OTA,Flexible,92
+BKG-0572,Suite,OTA,Flexible,174
+BKG-0573,Standard,Direct,Flexible,115
+BKG-0574,Suite,OTA,Pay at hotel,239
+BKG-0575,Suite,Corporate,Flexible,184
+BKG-0576,Standard,Corporate,Pay at hotel,166
+BKG-0577,Standard,Direct,Pay at hotel,201
+BKG-0578,Deluxe,OTA,Pay at hotel,145
+BKG-0579,Standard,Corporate,Pay at hotel,211
+BKG-0580,Suite,OTA,Pay at hotel,57
+BKG-0581,Deluxe,Walk-in,Flexible,169
+BKG-0582,Suite,OTA,Pay at hotel,75
+BKG-0583,Suite,OTA,Pay at hotel,168
+BKG-0584,Standard,OTA,Flexible,186
+BKG-0585,Deluxe,Walk-in,Flexible,40
+BKG-0586,Standard,Walk-in,Non-refundable,212
+BKG-0587,Deluxe,OTA,Non-refundable,107
+BKG-0588,Suite,Corporate,Pay at hotel,110
+BKG-0589,Suite,OTA,Non-refundable,124
+BKG-0590,Standard,OTA,Non-refundable,27
+BKG-0591,Suite,OTA,Pay at hotel,111
+BKG-0592,Suite,Walk-in,Flexible,137
+BKG-0593,Standard,Walk-in,Non-refundable,212
+BKG-0594,Deluxe,Corporate,Flexible,29
+BKG-0595,Suite,Corporate,Pay at hotel,202
+BKG-0596,Standard,OTA,Pay at hotel,57
+BKG-0597,Deluxe,Corporate,Non-refundable,35
+BKG-0598,Deluxe,Walk-in,Flexible,21
+BKG-0599,Deluxe,OTA,Non-refundable,124
+BKG-0600,Suite,Corporate,Pay at hotel,18
+BKG-0601,Suite,Walk-in,Flexible,228
+BKG-0602,Standard,Corporate,Pay at hotel,37
+BKG-0603,Suite,Corporate,Flexible,236
+BKG-0604,Suite,OTA,Pay at hotel,40
+BKG-0605,Standard,Direct,Pay at hotel,145
+BKG-0606,Suite,Direct,Pay at hotel,9
+BKG-0607,Deluxe,Corporate,Non-refundable,68
+BKG-0608,Standard,Direct,Pay at hotel,65
+BKG-0609,Standard,Walk-in,Pay at hotel,220
+BKG-0610,Deluxe,Walk-in,Non-refundable,206
+BKG-0611,Standard,Direct,Non-refundable,179
+BKG-0612,Suite,Walk-in,Non-refundable,114
+BKG-0613,Standard,Direct,Non-refundable,224
+BKG-0614,Standard,OTA,Flexible,163
+BKG-0615,Suite,Corporate,Non-refundable,80
+BKG-0616,Deluxe,Corporate,Flexible,142
+BKG-0617,Deluxe,Corporate,Pay at hotel,162
+BKG-0618,Standard,Walk-in,Non-refundable,81
+BKG-0619,Suite,Corporate,Flexible,112
+BKG-0620,Deluxe,OTA,Non-refundable,11
+BKG-0621,Deluxe,OTA,Non-refundable,227
+BKG-0622,Deluxe,Walk-in,Non-refundable,76
+BKG-0623,Standard,Corporate,Non-refundable,29
+BKG-0624,Deluxe,Corporate,Non-refundable,227
+BKG-0625,Standard,Corporate,Flexible,30
+BKG-0626,Suite,Walk-in,Pay at hotel,229
+BKG-0627,Suite,OTA,Non-refundable,177
+BKG-0628,Suite,Direct,Non-refundable,105
+BKG-0629,Standard,Corporate,Flexible,189
+BKG-0630,Standard,Direct,Flexible,2
+BKG-0631,Deluxe,Corporate,Non-refundable,172
+BKG-0632,Suite,Corporate,Non-refundable,190
+BKG-0633,Suite,Walk-in,Flexible,3
+BKG-0634,Deluxe,Direct,Pay at hotel,222
+BKG-0635,Standard,Corporate,Non-refundable,201
+BKG-0636,Standard,OTA,Non-refundable,31
+BKG-0637,Suite,Walk-in,Pay at hotel,131
+BKG-0638,Suite,Walk-in,Non-refundable,64
+BKG-0639,Standard,OTA,Pay at hotel,89
+BKG-0640,Standard,OTA,Pay at hotel,208
+BKG-0641,Suite,Corporate,Non-refundable,113
+BKG-0642,Standard,Corporate,Pay at hotel,172
+BKG-0643,Suite,Corporate,Pay at hotel,78
+BKG-0644,Standard,OTA,Non-refundable,184
+BKG-0645,Standard,Walk-in,Flexible,59
+BKG-0646,Suite,Walk-in,Pay at hotel,136
+BKG-0647,Suite,Direct,Flexible,216
+BKG-0648,Suite,Direct,Non-refundable,14
+BKG-0649,Deluxe,Walk-in,Flexible,18
+BKG-0650,Standard,Direct,Pay at hotel,61
+BKG-0651,Deluxe,OTA,Non-refundable,111
+BKG-0652,Standard,Walk-in,Non-refundable,169
+BKG-0653,Standard,OTA,Flexible,141
+BKG-0654,Suite,Corporate,Flexible,168
+BKG-0655,Standard,Direct,Non-refundable,55
+BKG-0656,Deluxe,Walk-in,Non-refundable,60
+BKG-0657,Standard,Direct,Pay at hotel,118
+BKG-0658,Suite,Direct,Pay at hotel,226
+BKG-0659,Suite,Walk-in,Non-refundable,124
+BKG-0660,Suite,OTA,Pay at hotel,0
+BKG-0661,Deluxe,OTA,Flexible,0
+BKG-0662,Deluxe,Walk-in,Non-refundable,66
+BKG-0663,Deluxe,Walk-in,Pay at hotel,28
+BKG-0664,Deluxe,Walk-in,Flexible,85
+BKG-0665,Standard,Direct,Pay at hotel,87
+BKG-0666,Standard,Walk-in,Non-refundable,144
+BKG-0667,Suite,Corporate,Pay at hotel,35
+BKG-0668,Deluxe,Direct,Flexible,65
+BKG-0669,Deluxe,Corporate,Non-refundable,104
+BKG-0670,Deluxe,Direct,Non-refundable,60
+BKG-0671,Suite,Direct,Pay at hotel,220
+BKG-0672,Deluxe,Direct,Pay at hotel,72
+BKG-0673,Standard,OTA,Pay at hotel,153
+BKG-0674,Suite,OTA,Pay at hotel,122
+BKG-0675,Deluxe,Corporate,Non-refundable,213
+BKG-0676,Deluxe,Direct,Non-refundable,61
+BKG-0677,Suite,OTA,Pay at hotel,19
+BKG-0678,Standard,Direct,Non-refundable,58
+BKG-0679,Standard,Corporate,Pay at hotel,44
+BKG-0680,Suite,Corporate,Pay at hotel,165
+BKG-0681,Standard,Walk-in,Flexible,92
+BKG-0682,Deluxe,OTA,Non-refundable,169
+BKG-0683,Standard,OTA,Pay at hotel,48
+BKG-0684,Suite,Walk-in,,131
+BKG-0685,Suite,Corporate,Flexible,202
+BKG-0686,Standard,Direct,Pay at hotel,175
+BKG-0687,Standard,Direct,Pay at hotel,34
+BKG-0688,Standard,Corporate,Flexible,3
+BKG-0689,Standard,Corporate,Pay at hotel,213
+BKG-0690,Deluxe,OTA,Non-refundable,147
+BKG-0691,Deluxe,OTA,Pay at hotel,200
+BKG-0692,Deluxe,OTA,Non-refundable,79
+BKG-0693,Suite,Direct,Pay at hotel,33
+BKG-0694,Deluxe,Corporate,Pay at hotel,79
+BKG-0695,Standard,Direct,Flexible,45
+BKG-0696,Standard,Direct,Pay at hotel,140
+BKG-0697,Standard,Walk-in,Flexible,76
+BKG-0698,Suite,Corporate,Pay at hotel,198
+BKG-0699,Deluxe,Direct,Non-refundable,34
+BKG-0700,Deluxe,Walk-in,Non-refundable,59
+BKG-0701,Suite,Direct,Flexible,158
+BKG-0702,Deluxe,Direct,Pay at hotel,164
+BKG-0703,Standard,Corporate,Pay at hotel,88
+BKG-0704,Standard,Direct,Pay at hotel,181
+BKG-0705,Suite,Walk-in,Flexible,225
+BKG-0706,Standard,OTA,Non-refundable,60
+BKG-0707,Suite,Direct,Flexible,21
+BKG-0708,Deluxe,Walk-in,Flexible,197
+BKG-0709,Suite,Direct,Pay at hotel,127
+BKG-0710,Standard,Corporate,Non-refundable,47
+BKG-0711,Suite,Direct,Pay at hotel,177
+BKG-0712,Deluxe,OTA,Flexible,9
+BKG-0713,Standard,Corporate,Pay at hotel,14
+BKG-0714,Standard,Corporate,Non-refundable,85
+BKG-0715,Standard,Direct,Pay at hotel,13
+BKG-0716,Deluxe,Corporate,Pay at hotel,73
+BKG-0717,Suite,Corporate,Pay at hotel,77
+BKG-0718,Standard,OTA,Flexible,84
+BKG-0719,Standard,OTA,Flexible,166
+BKG-0720,Deluxe,Corporate,Pay at hotel,222
+BKG-0721,Suite,Corporate,Flexible,31
+BKG-0722,Deluxe,Direct,Pay at hotel,216
+BKG-0723,Suite,OTA,Flexible,51
+BKG-0724,Deluxe,Walk-in,Flexible,6
+BKG-0725,Suite,Corporate,Non-refundable,30
+BKG-0726,Standard,Walk-in,Flexible,46
+BKG-0727,Standard,Corporate,Flexible,187
+BKG-0728,Suite,Direct,Non-refundable,201
+BKG-0729,Deluxe,OTA,Non-refundable,128
+BKG-0730,Deluxe,Walk-in,Pay at hotel,116
+BKG-0731,Deluxe,Corporate,Flexible,147
+BKG-0732,Standard,Direct,Pay at hotel,128
+BKG-0733,Deluxe,Corporate,Pay at hotel,153
+BKG-0734,Standard,Walk-in,Pay at hotel,68
+BKG-0735,Suite,Walk-in,Non-refundable,215
+BKG-0736,Deluxe,Direct,Flexible,213
+BKG-0737,Standard,Corporate,Non-refundable,14
+BKG-0738,Deluxe,Direct,Pay at hotel,73
+BKG-0739,Standard,Direct,Non-refundable,187
+BKG-0740,Standard,Corporate,Pay at hotel,155
+BKG-0741,Deluxe,Walk-in,Pay at hotel,205
+BKG-0742,Standard,Walk-in,Pay at hotel,234
+BKG-0743,Suite,Walk-in,Flexible,130
+BKG-0744,Standard,Direct,Pay at hotel,71
+BKG-0745,Deluxe,Direct,Flexible,21
+BKG-0746,Suite,OTA,Pay at hotel,210
+BKG-0747,Suite,OTA,Flexible,32
+BKG-0748,Standard,Corporate,Pay at hotel,210
+BKG-0749,Suite,Corporate,Flexible,103
+BKG-0750,Deluxe,Direct,Flexible,52
+BKG-0751,Suite,Direct,Pay at hotel,202
+BKG-0752,Suite,Direct,Pay at hotel,152
+BKG-0753,Suite,Direct,Pay at hotel,4
+BKG-0754,Deluxe,OTA,Non-refundable,69
+BKG-0755,Deluxe,OTA,Non-refundable,100
+BKG-0756,Deluxe,OTA,Flexible,173
+BKG-0757,Suite,Direct,Flexible,101
+BKG-0758,Standard,Walk-in,Flexible,198
+BKG-0759,Deluxe,OTA,Pay at hotel,71
+BKG-0760,Suite,OTA,Pay at hotel,56
+BKG-0761,Standard,Direct,Non-refundable,121
+BKG-0762,Suite,Direct,Pay at hotel,57
+BKG-0763,Deluxe,OTA,Non-refundable,101
+BKG-0764,Suite,Walk-in,Non-refundable,66
+BKG-0765,Standard,Direct,Flexible,110
+BKG-0766,Suite,OTA,Flexible,90
+BKG-0767,Standard,OTA,Non-refundable,191
+BKG-0768,Standard,Corporate,Non-refundable,15
+BKG-0769,Standard,OTA,Pay at hotel,113
+BKG-0770,Suite,Direct,Flexible,70
+BKG-0771,Standard,Corporate,Non-refundable,76
+BKG-0772,Suite,Walk-in,Non-refundable,84
+BKG-0773,Suite,Walk-in,Flexible,0
+BKG-0774,Suite,OTA,Pay at hotel,78
+BKG-0775,Suite,OTA,Pay at hotel,107
+BKG-0776,Standard,OTA,Non-refundable,29
+BKG-0777,Deluxe,Direct,Non-refundable,90
+BKG-0778,Standard,OTA,Flexible,18
+BKG-0779,Deluxe,OTA,Pay at hotel,60
+BKG-0780,Suite,Walk-in,Non-refundable,186
+BKG-0781,Standard,Corporate,Non-refundable,88
+BKG-0782,Standard,Walk-in,Non-refundable,72
+BKG-0783,Standard,Walk-in,,30
+BKG-0784,Deluxe,Direct,Pay at hotel,238
+BKG-0785,Standard,Direct,Non-refundable,154
+BKG-0786,Suite,Corporate,Pay at hotel,25
+BKG-0787,Deluxe,Walk-in,Pay at hotel,109
+BKG-0788,Deluxe,OTA,Pay at hotel,130
+BKG-0789,Suite,Walk-in,Flexible,18
+BKG-0790,Standard,Corporate,Non-refundable,233
+BKG-0791,Standard,OTA,Pay at hotel,62
+BKG-0792,Deluxe,Direct,Non-refundable,137
+BKG-0793,Deluxe,Direct,Flexible,227
+BKG-0794,Deluxe,Walk-in,Non-refundable,214
+BKG-0795,Suite,Corporate,Non-refundable,21
+BKG-0796,Deluxe,OTA,Non-refundable,233
+BKG-0797,Deluxe,Corporate,Pay at hotel,184
+BKG-0798,Deluxe,Walk-in,Flexible,198
+BKG-0799,Suite,Walk-in,Flexible,152
+BKG-0800,Standard,Direct,Non-refundable,39
+BKG-0801,Standard,OTA,Non-refundable,14
+BKG-0802,Suite,OTA,Pay at hotel,99
+BKG-0803,Deluxe,OTA,Flexible,145
+BKG-0804,Deluxe,OTA,Pay at hotel,82
+BKG-0805,Suite,Direct,Non-refundable,130
+BKG-0806,Suite,OTA,Non-refundable,152
+BKG-0807,Standard,Direct,Pay at hotel,119
+BKG-0808,Suite,OTA,Flexible,207
+BKG-0809,Suite,Direct,Non-refundable,139
+BKG-0810,Suite,OTA,Pay at hotel,6
+BKG-0811,Standard,Walk-in,Flexible,15
+BKG-0812,Suite,OTA,Flexible,131
+BKG-0813,Suite,OTA,Flexible,128
+BKG-0814,Standard,Direct,Pay at hotel,66
+BKG-0815,Standard,Walk-in,Flexible,15
+BKG-0816,Standard,Corporate,Pay at hotel,50
+BKG-0817,Standard,OTA,Pay at hotel,29
+BKG-0818,Standard,Corporate,Non-refundable,31
+BKG-0819,Suite,Direct,Flexible,160
+BKG-0820,Standard,OTA,,187
+BKG-0821,Standard,Walk-in,Flexible,151
+BKG-0822,Suite,OTA,Flexible,31
+BKG-0823,Deluxe,Corporate,,54
+BKG-0824,Deluxe,Walk-in,Non-refundable,90
+BKG-0825,Standard,Direct,Non-refundable,226
+BKG-0826,Standard,OTA,Pay at hotel,190
+BKG-0827,Suite,OTA,Pay at hotel,124
+BKG-0828,Standard,Corporate,Pay at hotel,59
+BKG-0829,Standard,Corporate,Pay at hotel,90
+BKG-0830,Suite,OTA,Non-refundable,207
+BKG-0831,Deluxe,Direct,Flexible,67
+BKG-0832,Suite,Walk-in,Flexible,28
+BKG-0833,Deluxe,Corporate,Pay at hotel,185
+BKG-0834,Standard,Direct,,198
+BKG-0835,Suite,OTA,Pay at hotel,19
+BKG-0836,Suite,OTA,Non-refundable,162
+BKG-0837,Suite,Corporate,Non-refundable,214
+BKG-0838,Standard,Corporate,Flexible,76
+BKG-0839,Suite,Walk-in,Pay at hotel,118
+BKG-0840,Suite,Direct,Non-refundable,200
+BKG-0841,Suite,Corporate,Flexible,20
+BKG-0842,Deluxe,Walk-in,Non-refundable,209
+BKG-0843,Suite,OTA,Pay at hotel,16
+BKG-0844,Suite,Walk-in,Non-refundable,179
+BKG-0845,Standard,Corporate,Non-refundable,91
+BKG-0846,Suite,Direct,Pay at hotel,106
+BKG-0847,Standard,Direct,Pay at hotel,30
+BKG-0848,Deluxe,OTA,Non-refundable,104
+BKG-0849,Suite,Direct,Flexible,98
+BKG-0850,Suite,OTA,Non-refundable,237
+BKG-0851,Standard,Corporate,Flexible,157
+BKG-0852,Deluxe,Direct,Pay at hotel,11
+BKG-0853,Suite,Walk-in,Non-refundable,114
+BKG-0854,Deluxe,Walk-in,Non-refundable,177
+BKG-0855,Standard,Direct,Non-refundable,29
+BKG-0856,Suite,OTA,Non-refundable,226
+BKG-0857,Standard,Walk-in,Pay at hotel,130
+BKG-0858,Standard,Walk-in,Flexible,22
+BKG-0859,Deluxe,Corporate,Non-refundable,142
+BKG-0860,Suite,Corporate,Pay at hotel,91
+BKG-0861,Standard,OTA,Non-refundable,133
+BKG-0862,Standard,Walk-in,Pay at hotel,71
+BKG-0863,Standard,Direct,Non-refundable,171
+BKG-0864,Deluxe,Direct,Non-refundable,79
+BKG-0865,Deluxe,OTA,Flexible,69
+BKG-0866,Deluxe,Direct,Pay at hotel,46
+BKG-0867,Suite,Corporate,Flexible,100
+BKG-0868,Standard,Direct,Flexible,95
+BKG-0869,Standard,OTA,Flexible,49
+BKG-0870,Deluxe,Walk-in,Non-refundable,104
+BKG-0871,Standard,Corporate,Flexible,236
+BKG-0872,Standard,Walk-in,Pay at hotel,108
+BKG-0873,Deluxe,Direct,Flexible,154
+BKG-0874,Deluxe,OTA,Non-refundable,97
+BKG-0875,Deluxe,Corporate,Pay at hotel,63
+BKG-0876,Standard,Direct,Pay at hotel,157
+BKG-0877,Deluxe,Walk-in,Pay at hotel,55
+BKG-0878,Deluxe,Walk-in,Flexible,76
+BKG-0879,Standard,Direct,Non-refundable,99
+BKG-0880,Deluxe,Direct,Pay at hotel,170
+BKG-0881,Deluxe,Corporate,Non-refundable,86
+BKG-0882,Deluxe,Corporate,Pay at hotel,73
+BKG-0883,Standard,Walk-in,Non-refundable,128
+BKG-0884,Suite,Direct,Non-refundable,138
+BKG-0885,Deluxe,Corporate,Flexible,170
+BKG-0886,Deluxe,Direct,Pay at hotel,233
+BKG-0887,Standard,Walk-in,Non-refundable,25
+BKG-0888,Standard,Corporate,Flexible,147
+BKG-0889,Suite,OTA,Non-refundable,143
+BKG-0890,Deluxe,OTA,Flexible,149
+BKG-0891,Deluxe,Corporate,Flexible,93
+BKG-0892,Deluxe,OTA,Pay at hotel,221
+BKG-0893,Deluxe,Corporate,Pay at hotel,93
+BKG-0894,Suite,Corporate,Non-refundable,91
+BKG-0895,Deluxe,Direct,Pay at hotel,163
+BKG-0896,Deluxe,Walk-in,Flexible,107
+BKG-0897,Standard,OTA,Non-refundable,100
+BKG-0898,Suite,Direct,Non-refundable,159
+BKG-0899,Standard,Walk-in,Flexible,186
+BKG-0900,Suite,Direct,Non-refundable,155
+BKG-0901,Deluxe,Corporate,Flexible,143
+BKG-0902,Suite,Corporate,Non-refundable,217
+BKG-0903,Standard,Direct,Non-refundable,96
+BKG-0904,Standard,Corporate,Flexible,175
+BKG-0905,Standard,OTA,Pay at hotel,10
+BKG-0906,Suite,Direct,Pay at hotel,108
+BKG-0907,Suite,Walk-in,Non-refundable,236
+BKG-0908,Suite,Corporate,Non-refundable,148
+BKG-0909,Deluxe,Corporate,Flexible,81
+BKG-0910,Deluxe,Walk-in,Non-refundable,179
+BKG-0911,Deluxe,Direct,Flexible,204
+BKG-0912,Deluxe,Direct,Non-refundable,92
+BKG-0913,Standard,OTA,Pay at hotel,120
+BKG-0914,Suite,OTA,Flexible,8
+BKG-0915,Standard,Corporate,Flexible,112
+BKG-0916,Deluxe,Direct,Non-refundable,81
+BKG-0917,Standard,Direct,Pay at hotel,15
+BKG-0918,Deluxe,Corporate,Non-refundable,184
+BKG-0919,Standard,Corporate,Pay at hotel,84
+BKG-0920,Standard,OTA,Non-refundable,4
+BKG-0921,Deluxe,Corporate,Non-refundable,68
+BKG-0922,Standard,OTA,Pay at hotel,43
+BKG-0923,Suite,OTA,Pay at hotel,172
+BKG-0924,Suite,Corporate,Pay at hotel,233
+BKG-0925,Deluxe,Walk-in,Flexible,42
+BKG-0926,Standard,Walk-in,Flexible,24
+BKG-0927,Deluxe,Corporate,Flexible,39
+BKG-0928,Deluxe,Direct,Flexible,33
+BKG-0929,Standard,Direct,Pay at hotel,170
+BKG-0930,Suite,Corporate,Flexible,15
+BKG-0931,Standard,OTA,Non-refundable,237
+BKG-0932,Suite,Walk-in,Flexible,125
+BKG-0933,Deluxe,OTA,Pay at hotel,38
+BKG-0934,Deluxe,OTA,Flexible,107
+BKG-0935,Suite,Direct,Non-refundable,32
+BKG-0936,Deluxe,Corporate,Non-refundable,22
+BKG-0937,Suite,Direct,Pay at hotel,61
+BKG-0938,Suite,Corporate,Non-refundable,9
+BKG-0939,Suite,Direct,Pay at hotel,77
+BKG-0940,Suite,Direct,Pay at hotel,192
+BKG-0941,Deluxe,Walk-in,Non-refundable,57
+BKG-0942,Deluxe,Direct,Pay at hotel,173
+BKG-0943,Standard,Walk-in,Pay at hotel,50
+BKG-0944,Suite,Direct,Flexible,149
+BKG-0945,Suite,Walk-in,Non-refundable,120
+BKG-0946,Suite,Corporate,Pay at hotel,30
+BKG-0947,Suite,Walk-in,Flexible,46
+BKG-0948,Suite,OTA,Non-refundable,99
+BKG-0949,Deluxe,Direct,Flexible,79
+BKG-0950,Standard,Direct,Flexible,205
+BKG-0951,Standard,Direct,Pay at hotel,7
+BKG-0952,Deluxe,Direct,Non-refundable,161
+BKG-0953,Suite,Corporate,Pay at hotel,23
+BKG-0954,Suite,OTA,Flexible,180
+BKG-0955,Suite,OTA,Non-refundable,180
+BKG-0956,Deluxe,Direct,Flexible,180
+BKG-0957,Deluxe,Walk-in,Flexible,107
+BKG-0958,Standard,Corporate,Flexible,179
+BKG-0959,Deluxe,Corporate,Non-refundable,126
+BKG-0960,Suite,OTA,Flexible,201
+BKG-0961,Standard,Walk-in,Non-refundable,143
+BKG-0962,Standard,Direct,Pay at hotel,15
+BKG-0963,Deluxe,Direct,Pay at hotel,153
+BKG-0964,Standard,OTA,,195
+BKG-0965,Standard,Direct,Non-refundable,210
+BKG-0966,Standard,Corporate,Flexible,206
+BKG-0967,Deluxe,OTA,Flexible,28
+BKG-0968,Suite,Corporate,Pay at hotel,131
+BKG-0969,Suite,Direct,Flexible,119
+BKG-0970,Standard,Direct,Non-refundable,218
+BKG-0971,Suite,Corporate,Pay at hotel,204
+BKG-0972,Deluxe,OTA,Flexible,86
+BKG-0973,Deluxe,Walk-in,Pay at hotel,12
+BKG-0974,Standard,OTA,Non-refundable,18
+BKG-0975,Standard,Corporate,Non-refundable,133
+BKG-0976,Standard,Corporate,Pay at hotel,190
+BKG-0977,Standard,OTA,Flexible,207
+BKG-0978,Suite,OTA,Non-refundable,109
+BKG-0979,Suite,Corporate,Flexible,52
+BKG-0980,Standard,Direct,Pay at hotel,35
+BKG-0981,Deluxe,Direct,Flexible,152
+BKG-0982,Standard,Direct,Pay at hotel,201
+BKG-0983,Suite,Corporate,Non-refundable,53
+BKG-0984,Standard,Corporate,Flexible,73
+BKG-0985,Standard,OTA,Pay at hotel,38
+BKG-0986,Suite,Corporate,Non-refundable,131
+BKG-0987,Suite,Direct,Pay at hotel,201
+BKG-0988,Deluxe,Corporate,Pay at hotel,89
+BKG-0989,Suite,Direct,Non-refundable,86
+BKG-0990,Standard,Walk-in,Pay at hotel,88
+BKG-0991,Standard,OTA,Flexible,164
+BKG-0992,Suite,OTA,Pay at hotel,218
+BKG-0993,Suite,Corporate,Non-refundable,32
+BKG-0994,Deluxe,OTA,Flexible,113
+BKG-0995,Standard,Walk-in,Flexible,107
+BKG-0996,Standard,OTA,Non-refundable,35
+BKG-0997,Standard,OTA,Non-refundable,105
+BKG-0998,Suite,OTA,Flexible,175
+BKG-0999,Suite,Walk-in,Flexible,119
+BKG-1000,Standard,Walk-in,Non-refundable,197
+BKG-1001,Standard,Direct,Pay at hotel,19
+BKG-1002,Suite,OTA,Pay at hotel,231
+BKG-1003,Deluxe,Direct,Pay at hotel,216
+BKG-1004,Suite,Corporate,Pay at hotel,42
+BKG-1005,Deluxe,OTA,Pay at hotel,8
+BKG-1006,Deluxe,Walk-in,Pay at hotel,57
+BKG-1007,Deluxe,Walk-in,Non-refundable,101
+BKG-1008,Suite,Direct,Non-refundable,94
+BKG-1009,Standard,Corporate,Pay at hotel,177
+BKG-1010,Suite,Corporate,Pay at hotel,90
+BKG-1011,Standard,Walk-in,Non-refundable,33
+BKG-1012,Standard,Walk-in,Non-refundable,148
+BKG-1013,Standard,Direct,Flexible,197
+BKG-1014,Suite,Walk-in,Non-refundable,43
+BKG-1015,Standard,Direct,Non-refundable,34
+BKG-1016,Deluxe,Corporate,Flexible,37
+BKG-1017,Deluxe,Walk-in,Non-refundable,7
+BKG-1018,Standard,Walk-in,Pay at hotel,213
+BKG-1019,Suite,Direct,Flexible,147
+BKG-1020,Suite,Direct,Pay at hotel,58
+BKG-1021,Suite,Direct,Flexible,56
+BKG-1022,Deluxe,Direct,Pay at hotel,42
+BKG-1023,Suite,OTA,Pay at hotel,188
+BKG-1024,Suite,OTA,Pay at hotel,11
+BKG-1025,Deluxe,Direct,Non-refundable,240
+BKG-1026,Deluxe,OTA,Pay at hotel,84
+BKG-1027,Suite,Corporate,Pay at hotel,121
+BKG-1028,Standard,OTA,Pay at hotel,119
+BKG-1029,Deluxe,Direct,Non-refundable,63
+BKG-1030,Suite,Corporate,Non-refundable,193
+BKG-1031,Standard,Direct,Pay at hotel,77
+BKG-1032,Standard,Direct,Pay at hotel,164
+BKG-1033,Standard,Walk-in,Flexible,124
+BKG-1034,Suite,Direct,Non-refundable,173
+BKG-1035,Suite,Walk-in,Non-refundable,143
+BKG-1036,Standard,Walk-in,Pay at hotel,206
+BKG-1037,Suite,Walk-in,Pay at hotel,46
+BKG-1038,Deluxe,Direct,Pay at hotel,235
+BKG-1039,Suite,Corporate,Pay at hotel,131
+BKG-1040,Standard,OTA,Flexible,176
+BKG-1041,Standard,Walk-in,Non-refundable,63
+BKG-1042,Standard,Walk-in,Non-refundable,21
+BKG-1043,Deluxe,Direct,Pay at hotel,3
+BKG-1044,Standard,OTA,Non-refundable,103
+BKG-1045,Standard,OTA,Pay at hotel,83
+BKG-1046,Deluxe,Walk-in,Flexible,182
+BKG-1047,Deluxe,Direct,Flexible,155
+BKG-1048,Deluxe,OTA,Pay at hotel,26
+BKG-1049,Suite,Corporate,Non-refundable,53
+BKG-1050,Suite,Direct,Non-refundable,172
+BKG-1051,Suite,Walk-in,Non-refundable,1
+BKG-1052,Deluxe,Walk-in,Pay at hotel,69
+BKG-1053,Deluxe,Walk-in,Flexible,160
+BKG-1054,Standard,Corporate,Flexible,99
+BKG-1055,Suite,Direct,Flexible,88
+BKG-1056,Suite,Direct,Pay at hotel,14
+BKG-1057,Deluxe,Walk-in,Non-refundable,203
+BKG-1058,Suite,Corporate,Pay at hotel,67
+BKG-1059,Standard,Corporate,Flexible,1
+BKG-1060,Deluxe,Walk-in,Flexible,194
+BKG-1061,Suite,Corporate,Flexible,213
+BKG-1062,Suite,OTA,Pay at hotel,65
+BKG-1063,Standard,OTA,Pay at hotel,46
+BKG-1064,Suite,Walk-in,Flexible,226
+BKG-1065,Standard,Corporate,Pay at hotel,101
+BKG-1066,Deluxe,OTA,Non-refundable,62
+BKG-1067,Suite,Walk-in,Flexible,70
+BKG-1068,Deluxe,Corporate,Flexible,207
+BKG-1069,Suite,Direct,Non-refundable,75
+BKG-1070,Standard,OTA,Non-refundable,189
+BKG-1071,Suite,Direct,Non-refundable,154
+BKG-1072,Suite,Direct,Non-refundable,153
+BKG-1073,Standard,Direct,Pay at hotel,147
+BKG-1074,Suite,Walk-in,Non-refundable,196
+BKG-1075,Standard,Walk-in,Non-refundable,45
+BKG-1076,Deluxe,Corporate,Non-refundable,171
+BKG-1077,Deluxe,Corporate,Non-refundable,153
+BKG-1078,Deluxe,OTA,Flexible,101
+BKG-1079,Suite,Direct,Flexible,192
+BKG-1080,Suite,Direct,Pay at hotel,75
+BKG-1081,Deluxe,Corporate,,206
+BKG-1082,Deluxe,Direct,Pay at hotel,207
+BKG-1083,Standard,Corporate,Flexible,29
+BKG-1084,Deluxe,Corporate,Pay at hotel,105
+BKG-1085,Standard,Walk-in,Flexible,5
+BKG-1086,Standard,OTA,Flexible,118
+BKG-1087,Suite,OTA,Pay at hotel,136
+BKG-1088,Deluxe,Walk-in,Non-refundable,19
+BKG-1089,Suite,Direct,Flexible,226
+BKG-1090,Suite,Walk-in,Pay at hotel,143
+BKG-1091,Deluxe,Walk-in,Flexible,213
+BKG-1092,Standard,OTA,Flexible,91
+BKG-1093,Standard,Corporate,Pay at hotel,112
+BKG-1094,Standard,OTA,Non-refundable,239
+BKG-1095,Deluxe,Direct,Non-refundable,69
+BKG-1096,Suite,Direct,Flexible,99
+BKG-1097,Suite,Walk-in,Pay at hotel,203
+BKG-1098,Standard,Corporate,Pay at hotel,112
+BKG-1099,Deluxe,Direct,Flexible,120
+BKG-1100,Suite,Direct,Pay at hotel,148
+BKG-1101,Standard,OTA,Non-refundable,142
+BKG-1102,Suite,Direct,Non-refundable,59
+BKG-1103,Standard,Walk-in,Non-refundable,119
+BKG-1104,Deluxe,Corporate,Pay at hotel,24
+BKG-1105,Suite,Direct,Non-refundable,85
+BKG-1106,Deluxe,Direct,Pay at hotel,194
+BKG-1107,Suite,OTA,Pay at hotel,146
+BKG-1108,Suite,Corporate,Flexible,161
+BKG-1109,Suite,Corporate,Non-refundable,10
+BKG-1110,Suite,Corporate,Flexible,198
+BKG-1111,Deluxe,Corporate,Flexible,58
+BKG-1112,Suite,OTA,Flexible,124
+BKG-1113,Suite,OTA,Pay at hotel,84
+BKG-1114,Standard,OTA,Non-refundable,184
+BKG-1115,Suite,OTA,Non-refundable,135
+BKG-1116,Standard,Direct,Non-refundable,214
+BKG-1117,Suite,Walk-in,Pay at hotel,110
+BKG-1118,Standard,Corporate,Flexible,167
+BKG-1119,Deluxe,Walk-in,Pay at hotel,14
+BKG-1120,Standard,Direct,Pay at hotel,215
+BKG-1121,Deluxe,Walk-in,Non-refundable,211
+BKG-1122,Suite,OTA,Pay at hotel,193
+BKG-1123,Suite,OTA,Pay at hotel,31
+BKG-1124,Deluxe,OTA,,151
+BKG-1125,Standard,Corporate,Pay at hotel,196
+BKG-1126,Suite,Corporate,Pay at hotel,131
+BKG-1127,Deluxe,Walk-in,Pay at hotel,29
+BKG-1128,Suite,Corporate,Pay at hotel,183
+BKG-1129,Deluxe,Direct,Flexible,149
+BKG-1130,Deluxe,Walk-in,Non-refundable,181
+BKG-1131,Deluxe,Corporate,Pay at hotel,123
+BKG-1132,Standard,Direct,Non-refundable,73
+BKG-1133,Deluxe,Direct,Non-refundable,76
+BKG-1134,Deluxe,Walk-in,Non-refundable,145
+BKG-1135,Suite,Direct,,216
+BKG-1136,Standard,OTA,Pay at hotel,111
+BKG-1137,Suite,Direct,,154
+BKG-1138,Suite,Direct,Pay at hotel,64
+BKG-1139,Deluxe,Corporate,Flexible,47
+BKG-1140,Deluxe,Corporate,Pay at hotel,72
+BKG-1141,Suite,Corporate,Pay at hotel,229
+BKG-1142,Deluxe,Walk-in,,185
+BKG-1143,Standard,Walk-in,Non-refundable,111
+BKG-1144,Deluxe,OTA,Non-refundable,198
+BKG-1145,Deluxe,Direct,Non-refundable,43
+BKG-1146,Standard,Direct,Non-refundable,171
+BKG-1147,Suite,Corporate,Non-refundable,49
+BKG-1148,Standard,Corporate,Pay at hotel,58
+BKG-1149,Deluxe,Walk-in,Flexible,41
+BKG-1150,Standard,Walk-in,Non-refundable,237
+BKG-1151,Standard,OTA,Pay at hotel,178
+BKG-1152,Suite,Corporate,Flexible,13
+BKG-1153,Suite,Direct,Pay at hotel,22
+BKG-1154,Suite,Direct,Pay at hotel,15
+BKG-1155,Standard,Walk-in,Flexible,115
+BKG-1156,Suite,Corporate,Flexible,158
+BKG-1157,Suite,Walk-in,Flexible,120
+BKG-1158,Suite,Corporate,Pay at hotel,139
+BKG-1159,Deluxe,Walk-in,Non-refundable,200
+BKG-1160,Suite,Direct,Pay at hotel,226
+BKG-1161,Suite,Corporate,Pay at hotel,60
+BKG-1162,Deluxe,Corporate,Non-refundable,168
+BKG-1163,Suite,OTA,Flexible,85
+BKG-1164,Standard,OTA,Pay at hotel,7
+BKG-1165,Suite,Direct,Pay at hotel,227
+BKG-1166,Suite,Direct,Flexible,40
+BKG-1167,Standard,Direct,Pay at hotel,77
+BKG-1168,Suite,Walk-in,Non-refundable,9
+BKG-1169,Deluxe,Corporate,Flexible,145
+BKG-1170,Standard,Corporate,Non-refundable,110
+BKG-1171,Standard,Direct,Pay at hotel,138
+BKG-1172,Deluxe,Direct,Flexible,108
+BKG-1173,Standard,Corporate,Flexible,171
+BKG-1174,Standard,Direct,Non-refundable,172
+BKG-1175,Deluxe,Corporate,Non-refundable,72
+BKG-1176,Suite,Direct,Pay at hotel,22
+BKG-1177,Suite,Direct,Flexible,27
+BKG-1178,Suite,Walk-in,Pay at hotel,185
+BKG-1179,Standard,Walk-in,Pay at hotel,24
+BKG-1180,Suite,OTA,Non-refundable,130
+BKG-1181,Suite,Corporate,Pay at hotel,61
+BKG-1182,Deluxe,OTA,Non-refundable,195
+BKG-1183,Standard,Walk-in,Pay at hotel,72
+BKG-1184,Deluxe,OTA,Non-refundable,50
+BKG-1185,Suite,Corporate,Pay at hotel,83
+BKG-1186,Suite,Walk-in,Flexible,110
+BKG-1187,Standard,Direct,Pay at hotel,44
+BKG-1188,Suite,Walk-in,Pay at hotel,53
+BKG-1189,Standard,OTA,Non-refundable,17
+BKG-1190,Deluxe,Direct,Flexible,164
+BKG-1191,Suite,Direct,Non-refundable,39
+BKG-1192,Standard,Corporate,Non-refundable,89
+BKG-1193,Suite,Direct,Flexible,12
+BKG-1194,Standard,OTA,Pay at hotel,48
+BKG-1195,Standard,Direct,Flexible,200
+BKG-1196,Suite,Direct,Non-refundable,225
+BKG-1197,Standard,Walk-in,Non-refundable,34
+BKG-1198,Deluxe,OTA,Pay at hotel,102
+BKG-1199,Standard,Corporate,Flexible,223
+BKG-1200,Standard,Walk-in,Pay at hotel,201
+BKG-1201,Suite,Walk-in,Flexible,188
+BKG-1202,Deluxe,Direct,Pay at hotel,70
+BKG-1203,Deluxe,Walk-in,Flexible,207
+BKG-1204,Standard,Direct,Flexible,27
+BKG-1205,Suite,Direct,Pay at hotel,207
+BKG-1206,Suite,Walk-in,Non-refundable,43
+BKG-1207,Standard,OTA,Non-refundable,100
+BKG-1208,Suite,OTA,Non-refundable,77
+BKG-1209,Suite,OTA,Flexible,136
+BKG-1210,Suite,Corporate,Pay at hotel,45
+BKG-1211,Suite,OTA,Flexible,195
+BKG-1212,Deluxe,Walk-in,Non-refundable,194
+BKG-1213,Suite,Walk-in,Pay at hotel,27
+BKG-1214,Suite,OTA,Pay at hotel,226
+BKG-1215,Deluxe,Walk-in,Flexible,36
+BKG-1216,Standard,OTA,Non-refundable,3
+BKG-1217,Standard,Walk-in,Non-refundable,217
+BKG-1218,Standard,Corporate,Pay at hotel,187
+BKG-1219,Suite,Direct,Non-refundable,41
+BKG-1220,Deluxe,Walk-in,Pay at hotel,148
+BKG-1221,Deluxe,Direct,Flexible,156
+BKG-1222,Suite,Walk-in,Non-refundable,91
+BKG-1223,Deluxe,OTA,Pay at hotel,166
+BKG-1224,Deluxe,Walk-in,Pay at hotel,71
+BKG-1225,Standard,Corporate,Flexible,99
+BKG-1226,Standard,OTA,Pay at hotel,176
+BKG-1227,Deluxe,Corporate,,77
+BKG-1228,Suite,Direct,Flexible,222
+BKG-1229,Suite,OTA,Pay at hotel,214
+BKG-1230,Deluxe,Direct,Flexible,151
+BKG-1231,Suite,Walk-in,Flexible,89
+BKG-1232,Deluxe,Direct,Pay at hotel,56
+BKG-1233,Standard,OTA,Non-refundable,55
+BKG-1234,Standard,OTA,Flexible,234
+BKG-1235,Deluxe,Corporate,Flexible,135
+BKG-1236,Standard,Walk-in,Non-refundable,115
+BKG-1237,Standard,Walk-in,Pay at hotel,5
+BKG-1238,Suite,Direct,Non-refundable,82
+BKG-1239,Standard,Corporate,Non-refundable,187
+BKG-1240,Deluxe,Corporate,Flexible,39
+BKG-1241,Standard,Direct,Pay at hotel,226
+BKG-1242,Suite,OTA,Flexible,107
+BKG-1243,Deluxe,OTA,Non-refundable,58
+BKG-1244,Suite,Walk-in,Flexible,153
+BKG-1245,Deluxe,Direct,Pay at hotel,61
+BKG-1246,Deluxe,Corporate,Pay at hotel,111
+BKG-1247,Deluxe,OTA,Pay at hotel,33
+BKG-1248,Deluxe,Corporate,Pay at hotel,77
+BKG-1249,Deluxe,Corporate,Pay at hotel,152
+BKG-1250,Suite,Corporate,,42
+BKG-1251,Suite,OTA,Non-refundable,226
+BKG-1252,Standard,Direct,Flexible,217
+BKG-1253,Deluxe,Direct,Non-refundable,154
+BKG-1254,Standard,Walk-in,Pay at hotel,73
+BKG-1255,Suite,Corporate,Non-refundable,131
+BKG-1256,Standard,Walk-in,Non-refundable,50
+BKG-1257,Standard,Direct,Non-refundable,130
+BKG-1258,Suite,Corporate,Pay at hotel,215
+BKG-1259,Deluxe,Direct,Non-refundable,16
+BKG-1260,Deluxe,OTA,Pay at hotel,84
+BKG-1261,Suite,OTA,Flexible,173
+BKG-1262,Deluxe,Corporate,Pay at hotel,136
+BKG-1263,Deluxe,Walk-in,Flexible,144
+BKG-1264,Suite,OTA,Non-refundable,186
+BKG-1265,Suite,Walk-in,Non-refundable,204
+BKG-1266,Suite,Walk-in,Non-refundable,114
+BKG-1267,Suite,Corporate,Flexible,234
+BKG-1268,Standard,Direct,Flexible,112
+BKG-1269,Suite,Direct,Non-refundable,114
+BKG-1270,Suite,Walk-in,Non-refundable,88
+BKG-1271,Suite,OTA,Flexible,137
+BKG-1272,Deluxe,Corporate,Flexible,195
+BKG-1273,Standard,Walk-in,Flexible,15
+BKG-1274,Suite,Walk-in,Pay at hotel,44
+BKG-1275,Standard,Direct,Non-refundable,133
+BKG-1276,Standard,Direct,Non-refundable,46
+BKG-1277,Deluxe,OTA,Non-refundable,199
+BKG-1278,Standard,Corporate,Flexible,11
+BKG-1279,Standard,Corporate,Flexible,203
+BKG-1280,Standard,Direct,Non-refundable,170
+BKG-1281,Suite,Direct,Pay at hotel,27
+BKG-1282,Suite,Direct,Non-refundable,88
+BKG-1283,Standard,OTA,Pay at hotel,41
+BKG-1284,Suite,Walk-in,Non-refundable,95
+BKG-1285,Standard,OTA,Non-refundable,231
+BKG-1286,Suite,Direct,Pay at hotel,210
+BKG-1287,Deluxe,OTA,Flexible,194
+BKG-1288,Suite,Walk-in,Flexible,198
+BKG-1289,Suite,Walk-in,Non-refundable,51
+BKG-1290,Suite,OTA,Pay at hotel,217
+BKG-1291,Suite,Corporate,Flexible,74
+BKG-1292,Deluxe,Walk-in,Non-refundable,67
+BKG-1293,Deluxe,Direct,Flexible,110
+BKG-1294,Suite,OTA,Flexible,194
+BKG-1295,Deluxe,Corporate,Non-refundable,186
+BKG-1296,Standard,OTA,Flexible,107
+BKG-1297,Standard,Walk-in,Pay at hotel,28
+BKG-1298,Standard,Walk-in,Pay at hotel,65
+BKG-1299,Standard,Direct,Flexible,102
+BKG-1300,Deluxe,OTA,Non-refundable,35
+BKG-1301,Standard,Corporate,Non-refundable,161
+BKG-1302,Deluxe,Walk-in,Pay at hotel,66
+BKG-1303,Suite,OTA,Flexible,22
+BKG-1304,Standard,OTA,Non-refundable,184
+BKG-1305,Deluxe,OTA,Pay at hotel,44
+BKG-1306,Suite,OTA,Pay at hotel,120
+BKG-1307,Standard,Corporate,Non-refundable,75
+BKG-1308,Standard,Corporate,Pay at hotel,55
+BKG-1309,Standard,Direct,Flexible,64
+BKG-1310,Suite,Direct,Non-refundable,213
+BKG-1311,Suite,Corporate,Pay at hotel,223
+BKG-1312,Deluxe,Direct,Pay at hotel,35
+BKG-1313,Suite,Direct,Flexible,52
+BKG-1314,Suite,Walk-in,Flexible,23
+BKG-1315,Suite,OTA,Pay at hotel,204
+BKG-1316,Suite,Direct,Flexible,110
+BKG-1317,Standard,OTA,Flexible,224
+BKG-1318,Suite,Walk-in,Flexible,237
+BKG-1319,Deluxe,Walk-in,Flexible,211
+BKG-1320,Deluxe,Corporate,,147
+BKG-1321,Deluxe,Direct,Non-refundable,217
+BKG-1322,Standard,Walk-in,Flexible,76
+BKG-1323,Suite,OTA,Pay at hotel,15
+BKG-1324,Suite,OTA,Non-refundable,9
+BKG-1325,Standard,OTA,Pay at hotel,161
+BKG-1326,Deluxe,Corporate,Pay at hotel,171
+BKG-1327,Deluxe,Corporate,Flexible,109
+BKG-1328,Suite,Corporate,Flexible,208
+BKG-1329,Standard,Walk-in,Non-refundable,228
+BKG-1330,Suite,Direct,Non-refundable,80
+BKG-1331,Standard,Direct,Pay at hotel,75
+BKG-1332,Deluxe,Walk-in,Non-refundable,123
+BKG-1333,Deluxe,Walk-in,Pay at hotel,157
+BKG-1334,Suite,Direct,Pay at hotel,7
+BKG-1335,Deluxe,OTA,Pay at hotel,211
+BKG-1336,Deluxe,Corporate,Pay at hotel,138
+BKG-1337,Standard,OTA,Pay at hotel,140
+BKG-1338,Standard,Walk-in,,177
+BKG-1339,Standard,Walk-in,Flexible,32
+BKG-1340,Standard,Direct,Non-refundable,92
+BKG-1341,Standard,Walk-in,Flexible,172
+BKG-1342,Standard,Direct,Flexible,203
+BKG-1343,Deluxe,Direct,Non-refundable,28
+BKG-1344,Suite,Corporate,Pay at hotel,195
+BKG-1345,Suite,OTA,Flexible,60
+BKG-1346,Suite,OTA,Pay at hotel,238
+BKG-1347,Suite,OTA,Flexible,40
+BKG-1348,Suite,OTA,Non-refundable,23
+BKG-1349,Suite,OTA,Non-refundable,206
+BKG-1350,Standard,OTA,Non-refundable,91
+BKG-1351,Suite,Direct,Pay at hotel,32
+BKG-1352,Standard,Direct,Pay at hotel,142
+BKG-1353,Suite,Corporate,Pay at hotel,16
+BKG-1354,Deluxe,Walk-in,Pay at hotel,152
+BKG-1355,Standard,Corporate,Pay at hotel,159
+BKG-1356,Standard,Walk-in,Pay at hotel,120
+BKG-1357,Deluxe,OTA,Flexible,25
+BKG-1358,Deluxe,OTA,Pay at hotel,26
+BKG-1359,Deluxe,Corporate,Non-refundable,167
+BKG-1360,Standard,Direct,Non-refundable,227
+BKG-1361,Deluxe,Corporate,Non-refundable,169
+BKG-1362,Suite,OTA,Non-refundable,77
+BKG-1363,Standard,OTA,Non-refundable,144
+BKG-1364,Standard,Walk-in,Pay at hotel,210
+BKG-1365,Deluxe,Corporate,Pay at hotel,163
+BKG-1366,Suite,Walk-in,Pay at hotel,43
+BKG-1367,Deluxe,Direct,Non-refundable,89
+BKG-1368,Deluxe,OTA,Pay at hotel,185
+BKG-1369,Deluxe,Corporate,Non-refundable,50
+BKG-1370,Standard,Walk-in,,14
+BKG-1371,Standard,Direct,Pay at hotel,231
+BKG-1372,Suite,Walk-in,Pay at hotel,95
+BKG-1373,Suite,Corporate,Non-refundable,28
+BKG-1374,Standard,Walk-in,Pay at hotel,0
+BKG-1375,Deluxe,Direct,Flexible,77
+BKG-1376,Suite,Direct,Flexible,145
+BKG-1377,Standard,Direct,Flexible,11
+BKG-1378,Standard,OTA,Pay at hotel,239
+BKG-1379,Deluxe,Corporate,Non-refundable,106
+BKG-1380,Suite,OTA,Pay at hotel,228
+BKG-1381,Deluxe,OTA,Pay at hotel,234
+BKG-1382,Suite,Corporate,Non-refundable,176
+BKG-1383,Suite,OTA,Non-refundable,93
+BKG-1384,Suite,OTA,Flexible,5
+BKG-1385,Deluxe,Corporate,Non-refundable,25
+BKG-1386,Suite,Walk-in,Flexible,115
+BKG-1387,Deluxe,Walk-in,Pay at hotel,18
+BKG-1388,Suite,Walk-in,Flexible,129
+BKG-1389,Suite,Corporate,Non-refundable,162
+BKG-1390,Suite,Direct,Pay at hotel,215
+BKG-1391,Suite,Direct,Pay at hotel,44
+BKG-1392,Standard,Walk-in,Flexible,227
+BKG-1393,Standard,Walk-in,Non-refundable,2
+BKG-1394,Suite,OTA,Non-refundable,36
+BKG-1395,Standard,OTA,Non-refundable,77
+BKG-1396,Standard,Corporate,Non-refundable,156
+BKG-1397,Deluxe,Corporate,Non-refundable,145
+BKG-1398,Suite,Corporate,Non-refundable,126
+BKG-1399,Suite,OTA,Pay at hotel,212
+BKG-1400,Suite,OTA,Flexible,71
+BKG-1401,Suite,OTA,Pay at hotel,163
+BKG-1402,Standard,Walk-in,Pay at hotel,193
+BKG-1403,Standard,OTA,Pay at hotel,18
+BKG-1404,Standard,Corporate,Pay at hotel,203
+BKG-1405,Suite,Direct,Flexible,61
+BKG-1406,Standard,OTA,Flexible,123
+BKG-1407,Deluxe,OTA,Flexible,25
+BKG-1408,Standard,Corporate,Flexible,13
+BKG-1409,Standard,Walk-in,Non-refundable,189
+BKG-1410,Standard,Direct,Non-refundable,117
+BKG-1411,Suite,Corporate,Flexible,153
+BKG-1412,Suite,OTA,Non-refundable,117
+BKG-1413,Standard,Corporate,Non-refundable,197
+BKG-1414,Deluxe,Direct,Pay at hotel,236
+BKG-1415,Standard,OTA,Non-refundable,46
+BKG-1416,Standard,Direct,Non-refundable,203
+BKG-1417,Deluxe,Walk-in,Pay at hotel,31
+BKG-1418,Standard,Walk-in,Non-refundable,232
+BKG-1419,Deluxe,OTA,Non-refundable,33
+BKG-1420,Standard,Direct,Pay at hotel,188
+BKG-1421,Deluxe,Direct,Non-refundable,91
+BKG-1422,Suite,OTA,Non-refundable,91
+BKG-1423,Deluxe,Direct,Flexible,39
+BKG-1424,Deluxe,OTA,Non-refundable,137
+BKG-1425,Standard,Direct,Pay at hotel,50
+BKG-1426,Standard,Walk-in,Flexible,141
+BKG-1427,Suite,Direct,Pay at hotel,57
+BKG-1428,Standard,Direct,Non-refundable,25
+BKG-1429,Deluxe,OTA,Flexible,197
+BKG-1430,Standard,Walk-in,Pay at hotel,104
+BKG-1431,Standard,Corporate,Flexible,154
+BKG-1432,Standard,Walk-in,Pay at hotel,173
+BKG-1433,Suite,Direct,Flexible,74
+BKG-1434,Standard,Walk-in,Pay at hotel,198
+BKG-1435,Standard,Corporate,Pay at hotel,79
+BKG-1436,Standard,Direct,Non-refundable,120
+BKG-1437,Suite,Walk-in,Non-refundable,8
+BKG-1438,Suite,Direct,Pay at hotel,116
+BKG-1439,Deluxe,Walk-in,Non-refundable,14
+BKG-1440,Standard,Walk-in,Pay at hotel,136
+BKG-1441,Standard,Walk-in,Flexible,26
+BKG-1442,Standard,Walk-in,Pay at hotel,227
+BKG-1443,Standard,Direct,Pay at hotel,44
+BKG-1444,Deluxe,Direct,Flexible,171
+BKG-1445,Suite,Walk-in,Flexible,153
+BKG-1446,Deluxe,Walk-in,Pay at hotel,221
+BKG-1447,Suite,Corporate,Pay at hotel,174
+BKG-1448,Standard,Direct,Non-refundable,163
+BKG-1449,Deluxe,Corporate,Flexible,41
+BKG-1450,Deluxe,Direct,Non-refundable,195
+BKG-1451,Standard,OTA,Flexible,164
+BKG-1452,Suite,Walk-in,Pay at hotel,144
+BKG-1453,Deluxe,Walk-in,Flexible,31
+BKG-1454,Suite,Corporate,Non-refundable,195
+BKG-1455,Suite,Corporate,Pay at hotel,107
+BKG-1456,Deluxe,Corporate,Pay at hotel,157
+BKG-1457,Standard,Direct,Flexible,84
+BKG-1458,Standard,Direct,Non-refundable,199
+BKG-1459,Suite,Walk-in,Non-refundable,194
+BKG-1460,Suite,Direct,Non-refundable,125
+BKG-1461,Standard,Direct,Flexible,72
+BKG-1462,Deluxe,Walk-in,Pay at hotel,50
+BKG-1463,Deluxe,Walk-in,Pay at hotel,34
+BKG-1464,Suite,Direct,Flexible,31
+BKG-1465,Suite,Corporate,Non-refundable,213
+BKG-1466,Deluxe,Direct,Non-refundable,58
+BKG-1467,Deluxe,Corporate,Flexible,43
+BKG-1468,Deluxe,OTA,Non-refundable,15
+BKG-1469,Suite,Corporate,Pay at hotel,137
+BKG-1470,Deluxe,OTA,Pay at hotel,30
+BKG-1471,Standard,Walk-in,Flexible,200
+BKG-1472,Standard,Direct,Pay at hotel,231
+BKG-1473,Standard,OTA,Flexible,96
+BKG-1474,Deluxe,Direct,Flexible,5
+BKG-1475,Deluxe,Corporate,Non-refundable,195
+BKG-1476,Suite,Corporate,Pay at hotel,109
+BKG-1477,Deluxe,OTA,Pay at hotel,63
+BKG-1478,Standard,Direct,Flexible,218
+BKG-1479,Standard,Corporate,Pay at hotel,84
+BKG-1480,Deluxe,OTA,Non-refundable,1
+BKG-1481,Deluxe,Walk-in,Pay at hotel,193
+BKG-1482,Suite,Walk-in,Flexible,154
+BKG-1483,Suite,OTA,Non-refundable,202
+BKG-1484,Suite,Walk-in,Pay at hotel,174
+BKG-1485,Standard,Walk-in,Pay at hotel,165
+BKG-1486,Deluxe,Walk-in,Pay at hotel,115
+BKG-1487,Standard,OTA,Non-refundable,209
+BKG-1488,Deluxe,OTA,Pay at hotel,108
+BKG-1489,Suite,Direct,Non-refundable,32
+BKG-1490,Suite,Direct,Non-refundable,173
+BKG-1491,Standard,Walk-in,Pay at hotel,72
+BKG-1492,Standard,Walk-in,Non-refundable,237
+BKG-1493,Standard,Corporate,Pay at hotel,201
+BKG-1494,Standard,Walk-in,Flexible,184
+BKG-1495,Standard,Corporate,Flexible,220
+BKG-1496,Deluxe,OTA,Flexible,99
+BKG-1497,Suite,Direct,Non-refundable,187
+BKG-1498,Deluxe,OTA,Non-refundable,72
+BKG-1499,Standard,OTA,Flexible,33
+BKG-1500,Deluxe,Direct,Non-refundable,79
+BKG-1501,Standard,Corporate,Pay at hotel,194
+BKG-1502,Suite,Corporate,Non-refundable,24
+BKG-1503,Standard,Walk-in,Pay at hotel,185
+BKG-1504,Deluxe,Direct,Non-refundable,98
+BKG-1505,Suite,Walk-in,Non-refundable,109
+BKG-1506,Suite,Corporate,Flexible,201
+BKG-1507,Standard,Direct,Flexible,10
+BKG-1508,Standard,Corporate,Pay at hotel,136
+BKG-1509,Suite,OTA,Non-refundable,212
+BKG-1510,Deluxe,Corporate,Flexible,189
+BKG-1511,Deluxe,OTA,Flexible,146
+BKG-1512,Standard,OTA,Flexible,233
+BKG-1513,Suite,OTA,Non-refundable,16
+BKG-1514,Deluxe,Corporate,Non-refundable,167
+BKG-1515,Standard,Walk-in,Pay at hotel,221
+BKG-1516,Deluxe,Direct,Non-refundable,25
+BKG-1517,Deluxe,Corporate,Pay at hotel,86
+BKG-1518,Deluxe,OTA,Non-refundable,140
+BKG-1519,Deluxe,Corporate,Flexible,51
+BKG-1520,Standard,OTA,Pay at hotel,23
+BKG-1521,Deluxe,Walk-in,Non-refundable,132
+BKG-1522,Deluxe,Walk-in,Flexible,42
+BKG-1523,Deluxe,OTA,Non-refundable,204
+BKG-1524,Standard,Corporate,Pay at hotel,63
+BKG-1525,Suite,Corporate,Flexible,206
+BKG-1526,Standard,Corporate,Pay at hotel,157
+BKG-1527,Suite,Direct,Non-refundable,209
+BKG-1528,Standard,Walk-in,Non-refundable,182
+BKG-1529,Deluxe,Direct,Non-refundable,86
+BKG-1530,Suite,Corporate,Flexible,173
+BKG-1531,Deluxe,Corporate,Pay at hotel,36
+BKG-1532,Suite,Direct,Flexible,90
+BKG-1533,Standard,OTA,Flexible,58
+BKG-1534,Suite,Direct,Non-refundable,81
+BKG-1535,Suite,Corporate,Pay at hotel,137
+BKG-1536,Standard,OTA,Pay at hotel,118
+BKG-1537,Suite,OTA,Pay at hotel,199
+BKG-1538,Standard,Direct,Non-refundable,56
+BKG-1539,Deluxe,Corporate,Pay at hotel,131
+BKG-1540,Suite,OTA,Flexible,36
+BKG-1541,Suite,Corporate,Pay at hotel,77
+BKG-1542,Suite,OTA,Non-refundable,125
+BKG-1543,Suite,Direct,Flexible,48
+BKG-1544,Suite,Direct,Flexible,10
+BKG-1545,Standard,Corporate,Pay at hotel,235
+BKG-1546,Suite,Walk-in,Flexible,13
+BKG-1547,Deluxe,OTA,Pay at hotel,125
+BKG-1548,Deluxe,Walk-in,Non-refundable,90
+BKG-1549,Deluxe,Walk-in,Non-refundable,107
+BKG-1550,Suite,Walk-in,Pay at hotel,235
+BKG-1551,Standard,Corporate,Non-refundable,166
+BKG-1552,Standard,Walk-in,Flexible,70
+BKG-1553,Suite,Walk-in,Pay at hotel,84
+BKG-1554,Standard,Corporate,Non-refundable,204
+BKG-1555,Standard,OTA,Non-refundable,224
+BKG-1556,Deluxe,Corporate,Pay at hotel,76
+BKG-1557,Standard,Corporate,Pay at hotel,5
+BKG-1558,Deluxe,OTA,Non-refundable,106
+BKG-1559,Deluxe,Corporate,Flexible,59
+BKG-1560,Suite,OTA,Flexible,133
+BKG-1561,Standard,Corporate,Flexible,211
+BKG-1562,Standard,OTA,Flexible,212
+BKG-1563,Deluxe,OTA,Flexible,71
+BKG-1564,Standard,OTA,Non-refundable,91
+BKG-1565,Deluxe,OTA,Non-refundable,48
+BKG-1566,Standard,Corporate,Non-refundable,40
+BKG-1567,Standard,Corporate,Pay at hotel,210
+BKG-1568,Standard,Direct,Pay at hotel,163
+BKG-1569,Standard,Walk-in,Pay at hotel,36
+BKG-1570,Standard,Direct,Flexible,235
+BKG-1571,Deluxe,OTA,Non-refundable,198
+BKG-1572,Standard,Walk-in,Non-refundable,171
+BKG-1573,Deluxe,Direct,Flexible,58
+BKG-1574,Suite,Direct,Flexible,109
+BKG-1575,Deluxe,Direct,Flexible,111
+BKG-1576,Deluxe,Direct,Non-refundable,102
+BKG-1577,Suite,Direct,Flexible,140
+BKG-1578,Deluxe,Corporate,Flexible,55
+BKG-1579,Suite,Direct,Flexible,222
+BKG-1580,Standard,Corporate,Pay at hotel,203
+BKG-1581,Suite,Direct,Non-refundable,39
+BKG-1582,Standard,Direct,Pay at hotel,20
+BKG-1583,Suite,Direct,Flexible,191
+BKG-1584,Suite,Direct,Flexible,79
+BKG-1585,Deluxe,Corporate,Non-refundable,90
+BKG-1586,Standard,OTA,Flexible,225
+BKG-1587,Standard,Direct,Flexible,134
+BKG-1588,Deluxe,Corporate,Flexible,238
+BKG-1589,Standard,Corporate,,2
+BKG-1590,Deluxe,Direct,Flexible,20
+BKG-1591,Suite,Walk-in,Flexible,177
+BKG-1592,Suite,Corporate,Flexible,31
+BKG-1593,Standard,OTA,Non-refundable,38
+BKG-1594,Standard,Direct,Non-refundable,129
+BKG-1595,Standard,Walk-in,Non-refundable,157
+BKG-1596,Standard,OTA,Flexible,131
+BKG-1597,Standard,OTA,Flexible,130
+BKG-1598,Suite,Corporate,Pay at hotel,127
+BKG-1599,Standard,OTA,Flexible,237
+BKG-1600,Deluxe,Walk-in,Non-refundable,14
+BKG-1601,Standard,Direct,Non-refundable,114
+BKG-1602,Standard,Walk-in,Flexible,221
+BKG-1603,Deluxe,OTA,Pay at hotel,157
+BKG-1604,Standard,Direct,Pay at hotel,210
+BKG-1605,Suite,Walk-in,Pay at hotel,85
+BKG-1606,Deluxe,Walk-in,Flexible,51
+BKG-1607,Deluxe,Direct,Pay at hotel,83
+BKG-1608,Deluxe,Walk-in,Non-refundable,139
+BKG-1609,Standard,Direct,Non-refundable,79
+BKG-1610,Suite,OTA,Flexible,232
+BKG-1611,Standard,OTA,Non-refundable,34
+BKG-1612,Deluxe,Walk-in,Flexible,214
+BKG-1613,Standard,Direct,Flexible,25
+BKG-1614,Deluxe,OTA,,92
+BKG-1615,Deluxe,Corporate,Pay at hotel,163
+BKG-1616,Deluxe,Direct,Non-refundable,105
+BKG-1617,Deluxe,OTA,Pay at hotel,34
+BKG-1618,Standard,OTA,Pay at hotel,73
+BKG-1619,Deluxe,Walk-in,Pay at hotel,10
+BKG-1620,Standard,Direct,Non-refundable,82
+BKG-1621,Deluxe,Direct,Non-refundable,145
+BKG-1622,Deluxe,Corporate,Non-refundable,208
+BKG-1623,Suite,Direct,Pay at hotel,19
+BKG-1624,Suite,Walk-in,Non-refundable,75
+BKG-1625,Suite,Walk-in,Flexible,77
+BKG-1626,Suite,OTA,Pay at hotel,33
+BKG-1627,Deluxe,OTA,Non-refundable,11
+BKG-1628,Suite,Corporate,Flexible,123
+BKG-1629,Suite,Walk-in,Pay at hotel,57
+BKG-1630,Standard,OTA,Flexible,191
+BKG-1631,Standard,Walk-in,Pay at hotel,134
+BKG-1632,Suite,Walk-in,Pay at hotel,180
+BKG-1633,Suite,Walk-in,Flexible,138
+BKG-1634,Standard,Corporate,Pay at hotel,206
+BKG-1635,Deluxe,Direct,Flexible,205
+BKG-1636,Suite,OTA,Pay at hotel,167
+BKG-1637,Deluxe,Direct,Pay at hotel,122
+BKG-1638,Suite,Walk-in,Non-refundable,25
+BKG-1639,Deluxe,OTA,Non-refundable,47
+BKG-1640,Suite,Corporate,Pay at hotel,194
+BKG-1641,Deluxe,Direct,Non-refundable,155
+BKG-1642,Suite,OTA,Flexible,161
+BKG-1643,Suite,Walk-in,Pay at hotel,108
+BKG-1644,Deluxe,Walk-in,Non-refundable,147
+BKG-1645,Suite,Walk-in,Non-refundable,133
+BKG-1646,Deluxe,Direct,Flexible,140
+BKG-1647,Standard,Direct,Non-refundable,134
+BKG-1648,Suite,Corporate,Pay at hotel,226
+BKG-1649,Standard,OTA,Flexible,58
+BKG-1650,Deluxe,Direct,Pay at hotel,203
+BKG-1651,Deluxe,OTA,Pay at hotel,85
+BKG-1652,Suite,OTA,Non-refundable,132
+BKG-1653,Standard,Walk-in,Pay at hotel,180
+BKG-1654,Suite,Walk-in,Flexible,212
+BKG-1655,Suite,Corporate,Flexible,117
+BKG-1656,Standard,Walk-in,Flexible,183
+BKG-1657,Standard,Corporate,Pay at hotel,7
+BKG-1658,Standard,Direct,Non-refundable,47
+BKG-1659,Standard,Direct,Flexible,126
+BKG-1660,Deluxe,Walk-in,Pay at hotel,95
+BKG-1661,Standard,OTA,Flexible,135
+BKG-1662,Standard,OTA,Pay at hotel,149
+BKG-1663,Deluxe,Walk-in,Flexible,193
+BKG-1664,Suite,OTA,Pay at hotel,16
+BKG-1665,Standard,Corporate,Flexible,129
+BKG-1666,Suite,Corporate,Pay at hotel,169
+BKG-1667,Standard,OTA,Pay at hotel,98
+BKG-1668,Suite,Corporate,Flexible,190
+BKG-1669,Deluxe,Corporate,Non-refundable,136
+BKG-1670,Deluxe,Walk-in,Non-refundable,79
+BKG-1671,Suite,OTA,Pay at hotel,2
+BKG-1672,Suite,OTA,Non-refundable,214
+BKG-1673,Deluxe,OTA,Non-refundable,72
+BKG-1674,Standard,OTA,,167
+BKG-1675,Standard,Direct,Non-refundable,122
+BKG-1676,Suite,Walk-in,Non-refundable,156
+BKG-1677,Deluxe,Walk-in,Flexible,95
+BKG-1678,Standard,OTA,Flexible,9
+BKG-1679,Standard,Walk-in,Pay at hotel,90
+BKG-1680,Suite,Direct,Non-refundable,144
+BKG-1681,Suite,OTA,Flexible,81
+BKG-1682,Standard,Corporate,Flexible,202
+BKG-1683,Suite,Direct,Pay at hotel,63
+BKG-1684,Suite,OTA,Pay at hotel,115
+BKG-1685,Standard,OTA,Pay at hotel,165
+BKG-1686,Deluxe,Direct,Non-refundable,5
+BKG-1687,Deluxe,Walk-in,Pay at hotel,2
+BKG-1688,Deluxe,Corporate,Flexible,167
+BKG-1689,Deluxe,Walk-in,Non-refundable,99
+BKG-1690,Suite,Walk-in,Pay at hotel,222
+BKG-1691,Standard,OTA,Pay at hotel,28
+BKG-1692,Standard,Direct,Pay at hotel,114
+BKG-1693,Standard,Direct,Flexible,54
+BKG-1694,Deluxe,Corporate,Non-refundable,199
+BKG-1695,Suite,Direct,,155
+BKG-1696,Standard,Walk-in,Pay at hotel,230
+BKG-1697,Deluxe,Walk-in,Pay at hotel,185
+BKG-1698,Suite,OTA,Non-refundable,235
+BKG-1699,Deluxe,Direct,Pay at hotel,6
+BKG-1700,Suite,OTA,Non-refundable,240
+BKG-1701,Standard,Direct,Flexible,105
+BKG-1702,Standard,OTA,Non-refundable,156
+BKG-1703,Deluxe,Direct,Non-refundable,60
+BKG-1704,Suite,OTA,Flexible,213
+BKG-1705,Suite,Corporate,Pay at hotel,239
+BKG-1706,Suite,Corporate,Flexible,126
+BKG-1707,Deluxe,Direct,,133
+BKG-1708,Standard,OTA,Non-refundable,90
+BKG-1709,Suite,Corporate,Flexible,13
+BKG-1710,Deluxe,Corporate,Pay at hotel,79
+BKG-1711,Suite,Corporate,Non-refundable,154
+BKG-1712,Suite,OTA,Non-refundable,20
+BKG-1713,Standard,Corporate,Non-refundable,150
+BKG-1714,Standard,Walk-in,Non-refundable,46
+BKG-1715,Deluxe,Direct,Non-refundable,83
+BKG-1716,Standard,OTA,Pay at hotel,223
+BKG-1717,Deluxe,Corporate,Flexible,37
+BKG-1718,Deluxe,Walk-in,Non-refundable,73
+BKG-1719,Suite,OTA,Non-refundable,106
+BKG-1720,Standard,Corporate,Pay at hotel,17
+BKG-1721,Deluxe,Corporate,Non-refundable,131
+BKG-1722,Deluxe,Direct,Non-refundable,91
+BKG-1723,Deluxe,Corporate,Flexible,77
+BKG-1724,Standard,Direct,Pay at hotel,22
+BKG-1725,Suite,OTA,Non-refundable,117
+BKG-1726,Deluxe,Walk-in,Pay at hotel,229
+BKG-1727,Deluxe,Direct,Pay at hotel,163
+BKG-1728,Standard,Corporate,Flexible,229
+BKG-1729,Suite,Direct,Non-refundable,39
+BKG-1730,Suite,Walk-in,Non-refundable,147
+BKG-1731,Deluxe,Corporate,Flexible,227
+BKG-1732,Suite,Direct,Pay at hotel,99
+BKG-1733,Suite,OTA,,232
+BKG-1734,Standard,Direct,Flexible,176
+BKG-1735,Standard,Direct,Pay at hotel,111
+BKG-1736,Suite,OTA,Non-refundable,108
+BKG-1737,Deluxe,Direct,Pay at hotel,71
+BKG-1738,Suite,Direct,Flexible,167
+BKG-1739,Standard,Corporate,Pay at hotel,14
+BKG-1740,Standard,Direct,Pay at hotel,54
+BKG-1741,Deluxe,Direct,Pay at hotel,101
+BKG-1742,Standard,Walk-in,Flexible,2
+BKG-1743,Deluxe,OTA,Pay at hotel,239
+BKG-1744,Suite,Direct,Non-refundable,176
+BKG-1745,Deluxe,OTA,,135
+BKG-1746,Standard,Walk-in,Pay at hotel,93
+BKG-1747,Deluxe,Direct,Flexible,149
+BKG-1748,Standard,Walk-in,Non-refundable,163
+BKG-1749,Suite,Walk-in,Flexible,37
+BKG-1750,Standard,Walk-in,Flexible,232
+BKG-1751,Standard,Direct,Flexible,210
+BKG-1752,Standard,OTA,,17
+BKG-1753,Deluxe,Walk-in,Pay at hotel,176
+BKG-1754,Suite,OTA,Flexible,198
+BKG-1755,Suite,Direct,Non-refundable,90
+BKG-1756,Suite,OTA,Pay at hotel,49
+BKG-1757,Deluxe,Corporate,Pay at hotel,152
+BKG-1758,Suite,Walk-in,Non-refundable,173
+BKG-1759,Standard,Direct,Flexible,39
+BKG-1760,Standard,OTA,Pay at hotel,157
+BKG-1761,Standard,Direct,Pay at hotel,55
+BKG-1762,Standard,Corporate,Non-refundable,42
+BKG-1763,Suite,Corporate,Flexible,141
+BKG-1764,Deluxe,OTA,Pay at hotel,10
+BKG-1765,Deluxe,OTA,Pay at hotel,64
+BKG-1766,Standard,Walk-in,Non-refundable,18
+BKG-1767,Standard,Corporate,Pay at hotel,221
+BKG-1768,Suite,Direct,Non-refundable,104
+BKG-1769,Deluxe,Direct,Flexible,217
+BKG-1770,Deluxe,OTA,Pay at hotel,119
+BKG-1771,Suite,OTA,Pay at hotel,30
+BKG-1772,Standard,Corporate,Pay at hotel,156
+BKG-1773,Deluxe,Direct,Pay at hotel,153
+BKG-1774,Suite,OTA,Non-refundable,100
+BKG-1775,Suite,Direct,Flexible,54
+BKG-1776,Standard,Direct,Non-refundable,129
+BKG-1777,Deluxe,Direct,Non-refundable,0
+BKG-1778,Suite,Corporate,Pay at hotel,233
+BKG-1779,Standard,Corporate,Non-refundable,212
+BKG-1780,Deluxe,Direct,Non-refundable,108
+BKG-1781,Deluxe,Direct,Non-refundable,30
+BKG-1782,Suite,Walk-in,Pay at hotel,90
+BKG-1783,Standard,Walk-in,Pay at hotel,226
+BKG-1784,Suite,Corporate,Pay at hotel,114
+BKG-1785,Suite,OTA,Flexible,220
+BKG-1786,Standard,Direct,Pay at hotel,29
+BKG-1787,Deluxe,Direct,Non-refundable,148
+BKG-1788,Standard,Walk-in,Pay at hotel,181
+BKG-1789,Deluxe,Direct,Flexible,75
+BKG-1790,Suite,Direct,Flexible,63
+BKG-1791,Deluxe,Walk-in,Non-refundable,39
+BKG-1792,Standard,OTA,Non-refundable,31
+BKG-1793,Deluxe,Walk-in,,204
+BKG-1794,Deluxe,Corporate,Non-refundable,99
+BKG-1795,Deluxe,Direct,Pay at hotel,209
+BKG-1796,Deluxe,Walk-in,Non-refundable,27
+BKG-1797,Standard,Direct,Non-refundable,229
+BKG-1798,Standard,Walk-in,Flexible,4
+BKG-1799,Deluxe,Walk-in,Pay at hotel,96
+BKG-1800,Standard,Direct,Flexible,209
+BKG-1801,Deluxe,Direct,Flexible,57
+BKG-1802,Standard,Corporate,Non-refundable,208
+BKG-1803,Deluxe,Walk-in,Pay at hotel,134
+BKG-1804,Deluxe,Direct,Non-refundable,211
+BKG-1805,Suite,Direct,Flexible,216
+BKG-1806,Suite,Direct,Flexible,8
+BKG-1807,Suite,Corporate,Non-refundable,1
+BKG-1808,Deluxe,Direct,Flexible,153
+BKG-1809,Deluxe,Corporate,,215
+BKG-1810,Deluxe,Walk-in,Flexible,162
+BKG-1811,Suite,Corporate,Flexible,168
+BKG-1812,Deluxe,Corporate,Pay at hotel,33
+BKG-1813,Suite,Direct,Flexible,235
+BKG-1814,Deluxe,Corporate,Pay at hotel,240
+BKG-1815,Suite,Direct,Non-refundable,21
+BKG-1816,Suite,Walk-in,Flexible,197
+BKG-1817,Deluxe,Walk-in,Flexible,189
+BKG-1818,Deluxe,Direct,Non-refundable,206
+BKG-1819,Suite,Walk-in,Pay at hotel,102
+BKG-1820,Deluxe,OTA,Flexible,14
+BKG-1821,Standard,OTA,Non-refundable,200
+BKG-1822,Deluxe,Direct,Non-refundable,37
+BKG-1823,Deluxe,Direct,Flexible,157
+BKG-1824,Standard,Corporate,Pay at hotel,151
+BKG-1825,Deluxe,Direct,Pay at hotel,145
+BKG-1826,Suite,OTA,Flexible,226
+BKG-1827,Deluxe,OTA,Flexible,43
+BKG-1828,Deluxe,Direct,Pay at hotel,8
+BKG-1829,Deluxe,OTA,Non-refundable,187
+BKG-1830,Deluxe,OTA,Flexible,29
+BKG-1831,Standard,OTA,Non-refundable,129
+BKG-1832,Suite,Corporate,Pay at hotel,209
+BKG-1833,Suite,Direct,Pay at hotel,30
+BKG-1834,Suite,Direct,Flexible,121
+BKG-1835,Deluxe,Walk-in,Pay at hotel,180
+BKG-1836,Suite,Walk-in,Non-refundable,55
+BKG-1837,Standard,OTA,Non-refundable,65
+BKG-1838,Suite,Direct,,13
+BKG-1839,Suite,Direct,Pay at hotel,53
+BKG-1840,Deluxe,OTA,Non-refundable,107
+BKG-1841,Standard,Walk-in,Flexible,187
+BKG-1842,Suite,Direct,Pay at hotel,163
+BKG-1843,Standard,Direct,Flexible,147
+BKG-1844,Deluxe,Walk-in,Non-refundable,173
+BKG-1845,Standard,OTA,Non-refundable,99
+BKG-1846,Deluxe,Direct,Flexible,218
+BKG-1847,Suite,Corporate,Flexible,180
+BKG-1848,Deluxe,Walk-in,Non-refundable,62
+BKG-1849,Suite,OTA,Flexible,139
+BKG-1850,Standard,Direct,Pay at hotel,201
+BKG-1851,Standard,Walk-in,Pay at hotel,142
+BKG-1852,Standard,Walk-in,Flexible,82
+BKG-1853,Suite,OTA,Pay at hotel,91
+BKG-1854,Deluxe,OTA,Non-refundable,145
+BKG-1855,Standard,Walk-in,Flexible,22
+BKG-1856,Standard,OTA,Non-refundable,191
+BKG-1857,Standard,Walk-in,Flexible,180
+BKG-1858,Standard,Walk-in,Non-refundable,9
+BKG-1859,Standard,OTA,Non-refundable,181
+BKG-1860,Deluxe,Walk-in,Pay at hotel,152
+BKG-1861,Deluxe,Walk-in,Non-refundable,69
+BKG-1862,Deluxe,Corporate,Flexible,199
+BKG-1863,Suite,Corporate,Flexible,30
+BKG-1864,Standard,Walk-in,Pay at hotel,102
+BKG-1865,Standard,Corporate,,125
+BKG-1866,Deluxe,Direct,Flexible,71
+BKG-1867,Standard,Walk-in,Flexible,100
+BKG-1868,Standard,Direct,Flexible,190
+BKG-1869,Deluxe,Direct,Pay at hotel,190
+BKG-1870,Standard,OTA,Flexible,182
+BKG-1871,Standard,Walk-in,Pay at hotel,36
+BKG-1872,Deluxe,Walk-in,Flexible,52
+BKG-1873,Suite,Direct,Flexible,214
+BKG-1874,Suite,Walk-in,Non-refundable,136
+BKG-1875,Standard,Direct,Flexible,200
+BKG-1876,Standard,OTA,Pay at hotel,130
+BKG-1877,Deluxe,Corporate,,45
+BKG-1878,Deluxe,Corporate,Non-refundable,116
+BKG-1879,Standard,Walk-in,Non-refundable,139
+BKG-1880,Deluxe,Walk-in,Flexible,176
+BKG-1881,Deluxe,Walk-in,Pay at hotel,136
+BKG-1882,Deluxe,Corporate,Pay at hotel,176
+BKG-1883,Deluxe,Walk-in,Non-refundable,119
+BKG-1884,Standard,Walk-in,Flexible,83
+BKG-1885,Standard,Walk-in,Flexible,183
+BKG-1886,Deluxe,Corporate,Non-refundable,169
+BKG-1887,Deluxe,OTA,Flexible,89
+BKG-1888,Deluxe,Walk-in,Non-refundable,121
+BKG-1889,Suite,Walk-in,Flexible,157
+BKG-1890,Standard,Direct,Pay at hotel,223
+BKG-1891,Suite,OTA,Pay at hotel,73
+BKG-1892,Suite,OTA,Flexible,7
+BKG-1893,Deluxe,Walk-in,Pay at hotel,194
+BKG-1894,Suite,Direct,Non-refundable,1
+BKG-1895,Standard,Corporate,Non-refundable,236
+BKG-1896,Standard,OTA,Flexible,6
+BKG-1897,Suite,Walk-in,Flexible,51
+BKG-1898,Deluxe,Corporate,Pay at hotel,131
+BKG-1899,Suite,Walk-in,Pay at hotel,228
+BKG-1900,Standard,OTA,Non-refundable,129
+BKG-1901,Suite,OTA,Flexible,172
+BKG-1902,Standard,Direct,Pay at hotel,65
+BKG-1903,Suite,Walk-in,Flexible,67
+BKG-1904,Standard,Direct,Non-refundable,145
+BKG-1905,Standard,Walk-in,Pay at hotel,195
+BKG-1906,Deluxe,Corporate,Non-refundable,145
+BKG-1907,Suite,Corporate,Pay at hotel,193
+BKG-1908,Deluxe,Corporate,Flexible,159
+BKG-1909,Suite,Walk-in,Flexible,106
+BKG-1910,Suite,OTA,Pay at hotel,74
+BKG-1911,Deluxe,Walk-in,Flexible,116
+BKG-1912,Suite,Walk-in,Pay at hotel,31
+BKG-1913,Standard,Walk-in,Flexible,156
+BKG-1914,Deluxe,Corporate,Flexible,209
+BKG-1915,Standard,Corporate,Pay at hotel,135
+BKG-1916,Standard,Walk-in,Non-refundable,36
+BKG-1917,Suite,OTA,Flexible,195
+BKG-1918,Standard,Walk-in,Non-refundable,202
+BKG-1919,Suite,Direct,Non-refundable,137
+BKG-1920,Deluxe,Direct,Flexible,0
+BKG-1921,Deluxe,Corporate,Flexible,240
+BKG-1922,Deluxe,Corporate,Non-refundable,124
+BKG-1923,Standard,OTA,Pay at hotel,44
+BKG-1924,Deluxe,Corporate,Flexible,206
+BKG-1925,Standard,Direct,Non-refundable,229
+BKG-1926,Deluxe,Direct,Flexible,239
+BKG-1927,Deluxe,Direct,Non-refundable,35
+BKG-1928,Suite,Walk-in,Non-refundable,87
+BKG-1929,Deluxe,Corporate,Flexible,69
+BKG-1930,Standard,Walk-in,Non-refundable,103
+BKG-1931,Deluxe,OTA,Flexible,15
+BKG-1932,Standard,OTA,Non-refundable,193
+BKG-1933,Suite,Corporate,,109
+BKG-1934,Suite,Corporate,Pay at hotel,185
+BKG-1935,Deluxe,OTA,Pay at hotel,52
+BKG-1936,Standard,Corporate,Pay at hotel,63
+BKG-1937,Suite,OTA,Non-refundable,233
+BKG-1938,Deluxe,Walk-in,Flexible,69
+BKG-1939,Deluxe,OTA,Non-refundable,228
+BKG-1940,Deluxe,Walk-in,Flexible,10
+BKG-1941,Standard,Walk-in,Flexible,126
+BKG-1942,Deluxe,OTA,Non-refundable,211
+BKG-1943,Suite,Corporate,Flexible,24
+BKG-1944,Suite,Walk-in,Non-refundable,10
+BKG-1945,Standard,OTA,Flexible,123
+BKG-1946,Deluxe,Walk-in,Flexible,155
+BKG-1947,Standard,Corporate,Flexible,6
+BKG-1948,Suite,Corporate,Non-refundable,6
+BKG-1949,Suite,OTA,Pay at hotel,64
+BKG-1950,Standard,OTA,Non-refundable,161
+BKG-1951,Deluxe,Direct,Flexible,81
+BKG-1952,Suite,Walk-in,Flexible,79
+BKG-1953,Deluxe,Walk-in,Flexible,17
+BKG-1954,Standard,Direct,Flexible,148
+BKG-1955,Standard,Walk-in,Flexible,136
+BKG-1956,Suite,OTA,Pay at hotel,115
+BKG-1957,Suite,Corporate,Flexible,233
+BKG-1958,Suite,Direct,Non-refundable,27
+BKG-1959,Deluxe,Walk-in,Non-refundable,151
+BKG-1960,Standard,Direct,,239
+BKG-1961,Suite,OTA,Pay at hotel,120
+BKG-1962,Deluxe,Corporate,Flexible,69
+BKG-1963,Standard,Direct,,100
+BKG-1964,Deluxe,Direct,Flexible,84
+BKG-1965,Standard,Walk-in,Pay at hotel,137
+BKG-1966,Suite,Walk-in,Non-refundable,193
+BKG-1967,Suite,Walk-in,Flexible,158
+BKG-1968,Suite,OTA,Flexible,197
+BKG-1969,Deluxe,Walk-in,Pay at hotel,97
+BKG-1970,Suite,Walk-in,Pay at hotel,147
+BKG-1971,Suite,Corporate,Pay at hotel,4
+BKG-1972,Suite,Corporate,Non-refundable,85
+BKG-1973,Suite,OTA,Flexible,234
+BKG-1974,Deluxe,Direct,,106
+BKG-1975,Standard,Walk-in,Pay at hotel,148
+BKG-1976,Standard,Walk-in,Flexible,104
+BKG-1977,Deluxe,Direct,Flexible,41
+BKG-1978,Standard,Corporate,Non-refundable,230
+BKG-1979,Standard,Direct,Flexible,29
+BKG-1980,Standard,Direct,Pay at hotel,80
+BKG-1981,Deluxe,Walk-in,Pay at hotel,150
+BKG-1982,Suite,Walk-in,Non-refundable,60
+BKG-1983,Deluxe,OTA,Pay at hotel,184
+BKG-1984,Standard,Direct,Pay at hotel,109
+BKG-1985,Standard,OTA,Non-refundable,105
+BKG-1986,Deluxe,OTA,Non-refundable,180
+BKG-1987,Standard,Direct,Non-refundable,39
+BKG-1988,Suite,OTA,Pay at hotel,155
+BKG-1989,Suite,Walk-in,Pay at hotel,197
+BKG-1990,Deluxe,Walk-in,Non-refundable,65
+BKG-1991,Suite,Direct,Non-refundable,106
+BKG-1992,Standard,OTA,Non-refundable,18
+BKG-1993,Deluxe,Corporate,Non-refundable,15
+BKG-1994,Standard,OTA,Flexible,29
+BKG-1995,Deluxe,Corporate,Flexible,108
+BKG-1996,Standard,Direct,Pay at hotel,115
+BKG-1997,Suite,OTA,Flexible,23
+BKG-1998,Suite,OTA,Flexible,109
+BKG-1999,Suite,Walk-in,Pay at hotel,225
+BKG-2000,Standard,Walk-in,Flexible,231
+BKG-2001,Deluxe,Direct,Non-refundable,147
+BKG-2002,Standard,Walk-in,Pay at hotel,201
+BKG-2003,Suite,Direct,Pay at hotel,130
+BKG-2004,Standard,Corporate,Pay at hotel,180
+BKG-2005,Deluxe,Corporate,Non-refundable,68
+BKG-2006,Standard,OTA,Pay at hotel,97
+BKG-2007,Standard,Corporate,Pay at hotel,136
+BKG-2008,Deluxe,Direct,Pay at hotel,150
+BKG-2009,Standard,Walk-in,Pay at hotel,101
+BKG-2010,Standard,Direct,Pay at hotel,3
+BKG-2011,Suite,Direct,Non-refundable,196
+BKG-2012,Standard,Corporate,Non-refundable,34
+BKG-2013,Deluxe,OTA,Flexible,140
+BKG-2014,Suite,OTA,Non-refundable,56
+BKG-2015,Deluxe,Walk-in,Pay at hotel,44
+BKG-2016,Standard,OTA,Pay at hotel,178
+BKG-2017,Deluxe,Walk-in,Pay at hotel,218
+BKG-2018,Standard,Direct,Pay at hotel,239
+BKG-2019,Suite,OTA,Pay at hotel,187
+BKG-2020,Standard,Walk-in,Pay at hotel,117
+BKG-2021,Suite,Walk-in,Flexible,49
+BKG-2022,Standard,Walk-in,Non-refundable,138
+BKG-2023,Deluxe,Direct,Non-refundable,54
+BKG-2024,Suite,OTA,Non-refundable,190
+BKG-2025,Suite,Direct,Flexible,83
+BKG-2026,Suite,OTA,Non-refundable,173
+BKG-2027,Standard,OTA,Non-refundable,203
+BKG-2028,Suite,Corporate,Pay at hotel,199
+BKG-2029,Deluxe,Walk-in,Flexible,175
+BKG-2030,Suite,Walk-in,Flexible,172
+BKG-2031,Deluxe,Walk-in,Pay at hotel,37
+BKG-2032,Deluxe,OTA,Non-refundable,224
+BKG-2033,Standard,OTA,Pay at hotel,133
+BKG-2034,Suite,Walk-in,Non-refundable,46
+BKG-2035,Suite,Corporate,,143
+BKG-2036,Standard,Corporate,Flexible,192
+BKG-2037,Suite,OTA,Pay at hotel,85
+BKG-2038,Suite,Walk-in,Pay at hotel,106
+BKG-2039,Deluxe,Corporate,Pay at hotel,182
+BKG-2040,Deluxe,Walk-in,Flexible,65
+BKG-2041,Suite,Corporate,Pay at hotel,107
+BKG-2042,Suite,Corporate,Pay at hotel,164
+BKG-2043,Standard,OTA,Flexible,28
+BKG-2044,Suite,Corporate,Pay at hotel,0
+BKG-2045,Deluxe,Walk-in,Flexible,128
+BKG-2046,Deluxe,Walk-in,Pay at hotel,80
+BKG-2047,Suite,Direct,Non-refundable,49
+BKG-2048,Standard,Direct,Pay at hotel,118
+BKG-2049,Standard,Corporate,Pay at hotel,24
+BKG-2050,Deluxe,OTA,Flexible,164
+BKG-2051,Suite,Corporate,Pay at hotel,38
+BKG-2052,Suite,Walk-in,Flexible,119
+BKG-2053,Suite,Direct,Non-refundable,48
+BKG-2054,Deluxe,OTA,Pay at hotel,119
+BKG-2055,Deluxe,Direct,Pay at hotel,13
+BKG-2056,Deluxe,Direct,Flexible,196
+BKG-2057,Standard,Walk-in,Flexible,66
+BKG-2058,Suite,Walk-in,Pay at hotel,84
+BKG-2059,Suite,Direct,Flexible,156
+BKG-2060,Deluxe,Walk-in,Non-refundable,46
+BKG-2061,Suite,OTA,Pay at hotel,65
+BKG-2062,Suite,Direct,Pay at hotel,46
+BKG-2063,Suite,Direct,Flexible,165
+BKG-2064,Suite,Walk-in,Pay at hotel,215
+BKG-2065,Suite,OTA,Flexible,204
+BKG-2066,Standard,OTA,Flexible,141
+BKG-2067,Deluxe,Walk-in,Pay at hotel,118
+BKG-2068,Suite,Walk-in,Pay at hotel,17
+BKG-2069,Deluxe,Corporate,Flexible,191
+BKG-2070,Standard,OTA,Non-refundable,181
+BKG-2071,Suite,OTA,Pay at hotel,230
+BKG-2072,Deluxe,OTA,Non-refundable,228
+BKG-2073,Standard,Corporate,Pay at hotel,16
+BKG-2074,Suite,Corporate,Non-refundable,54
+BKG-2075,Suite,Walk-in,Flexible,11
+BKG-2076,Deluxe,Corporate,Non-refundable,129
+BKG-2077,Standard,Direct,,147
+BKG-2078,Standard,Direct,Non-refundable,82
+BKG-2079,Deluxe,Corporate,Flexible,29
+BKG-2080,Suite,OTA,Non-refundable,167
+BKG-2081,Suite,OTA,Pay at hotel,37
+BKG-2082,Deluxe,Corporate,Non-refundable,26
+BKG-2083,Standard,OTA,Pay at hotel,17
+BKG-2084,Suite,Direct,Pay at hotel,95
+BKG-2085,Deluxe,Direct,Non-refundable,232
+BKG-2086,Suite,Walk-in,Flexible,100
+BKG-2087,Standard,Walk-in,Non-refundable,221
+BKG-2088,Deluxe,Corporate,Non-refundable,59
+BKG-2089,Deluxe,Corporate,Non-refundable,116
+BKG-2090,Suite,OTA,Pay at hotel,153
+BKG-2091,Standard,OTA,Non-refundable,93
+BKG-2092,Suite,OTA,Pay at hotel,230
+BKG-2093,Standard,Walk-in,Non-refundable,163
+BKG-2094,Deluxe,Corporate,Non-refundable,229
+BKG-2095,Deluxe,Direct,Pay at hotel,178
+BKG-2096,Suite,Walk-in,Non-refundable,75
+BKG-2097,Suite,OTA,Non-refundable,161
+BKG-2098,Suite,Corporate,Pay at hotel,47
+BKG-2099,Standard,Corporate,Pay at hotel,165
+BKG-2100,Suite,Walk-in,Pay at hotel,119
+BKG-2101,Suite,OTA,Flexible,236
+BKG-2102,Standard,Corporate,Flexible,88
+BKG-2103,Suite,Walk-in,Flexible,225
+BKG-2104,Deluxe,OTA,Non-refundable,91
+BKG-2105,Standard,Direct,Pay at hotel,86
+BKG-2106,Standard,Corporate,Pay at hotel,127
+BKG-2107,Standard,Corporate,Flexible,211
+BKG-2108,Deluxe,Corporate,Pay at hotel,141
+BKG-2109,Deluxe,Direct,Flexible,198
+BKG-2110,Standard,Corporate,Pay at hotel,6
+BKG-2111,Suite,Corporate,Pay at hotel,218
+BKG-2112,Standard,Walk-in,Flexible,50
+BKG-2113,Deluxe,Direct,Pay at hotel,120
+BKG-2114,Standard,Corporate,Flexible,189
+BKG-2115,Standard,Corporate,Pay at hotel,19
+BKG-2116,Deluxe,Direct,Non-refundable,171
+BKG-2117,Suite,Corporate,Non-refundable,137
+BKG-2118,Standard,Walk-in,Pay at hotel,237
+BKG-2119,Suite,Walk-in,Pay at hotel,106
+BKG-2120,Suite,Corporate,Non-refundable,43
+BKG-2121,Suite,OTA,Pay at hotel,8
+BKG-2122,Suite,Direct,Pay at hotel,135
+BKG-2123,Deluxe,Direct,Non-refundable,205
+BKG-2124,Deluxe,Walk-in,Flexible,197
+BKG-2125,Standard,Walk-in,Non-refundable,150
+BKG-2126,Suite,Direct,Non-refundable,195
+BKG-2127,Deluxe,Walk-in,Non-refundable,235
+BKG-2128,Standard,Corporate,Flexible,108
+BKG-2129,Deluxe,OTA,Non-refundable,184
+BKG-2130,Deluxe,Direct,Pay at hotel,107
+BKG-2131,Standard,Direct,Non-refundable,82
+BKG-2132,Standard,Corporate,Non-refundable,8
+BKG-2133,Standard,Walk-in,Flexible,154
+BKG-2134,Suite,Direct,Pay at hotel,81
+BKG-2135,Standard,Walk-in,Pay at hotel,109
+BKG-2136,Standard,Direct,Flexible,41
+BKG-2137,Suite,Corporate,Pay at hotel,232
+BKG-2138,Suite,Walk-in,Non-refundable,58
+BKG-2139,Standard,OTA,Pay at hotel,182
+BKG-2140,Deluxe,OTA,Flexible,109
+BKG-2141,Deluxe,Direct,Pay at hotel,227
+BKG-2142,Standard,Direct,Pay at hotel,235
+BKG-2143,Deluxe,OTA,,171
+BKG-2144,Suite,Walk-in,Flexible,133
+BKG-2145,Deluxe,Direct,Flexible,207
+BKG-2146,Standard,OTA,Flexible,220
+BKG-2147,Suite,Corporate,Flexible,212
+BKG-2148,Standard,Direct,Non-refundable,144
+BKG-2149,Deluxe,Corporate,Pay at hotel,124
+BKG-2150,Deluxe,OTA,Non-refundable,182
+BKG-2151,Standard,Direct,Pay at hotel,189
+BKG-2152,Standard,Direct,Non-refundable,49
+BKG-2153,Deluxe,Walk-in,Pay at hotel,214
+BKG-2154,Standard,OTA,Flexible,1
+BKG-2155,Standard,OTA,Pay at hotel,190
+BKG-2156,Deluxe,Corporate,Pay at hotel,120
+BKG-2157,Standard,Walk-in,Flexible,15
+BKG-2158,Deluxe,OTA,Flexible,214
+BKG-2159,Deluxe,Direct,Non-refundable,157
+BKG-2160,Suite,OTA,Pay at hotel,220
+BKG-2161,Deluxe,OTA,Flexible,13
+BKG-2162,Standard,Corporate,Pay at hotel,86
+BKG-2163,Suite,Corporate,Pay at hotel,84
+BKG-2164,Suite,Direct,Non-refundable,77
+BKG-2165,Deluxe,OTA,Pay at hotel,104
+BKG-2166,Deluxe,Corporate,Pay at hotel,53
+BKG-2167,Deluxe,Walk-in,Non-refundable,8
+BKG-2168,Suite,OTA,,89
+BKG-2169,Standard,Walk-in,Non-refundable,168
+BKG-2170,Deluxe,OTA,Flexible,213
+BKG-2171,Suite,OTA,Flexible,72
+BKG-2172,Deluxe,Corporate,Flexible,239
+BKG-2173,Suite,OTA,Flexible,156
+BKG-2174,Standard,Corporate,Non-refundable,236
+BKG-2175,Suite,Corporate,Non-refundable,91
+BKG-2176,Deluxe,Corporate,Non-refundable,12
+BKG-2177,Deluxe,Corporate,Non-refundable,215
+BKG-2178,Suite,Corporate,Non-refundable,49
+BKG-2179,Deluxe,Corporate,Pay at hotel,67
+BKG-2180,Standard,Walk-in,Non-refundable,179
+BKG-2181,Deluxe,Walk-in,Flexible,139
+BKG-2182,Suite,Walk-in,Pay at hotel,138
+BKG-2183,Deluxe,Corporate,Non-refundable,212
+BKG-2184,Standard,Direct,Flexible,168
+BKG-2185,Standard,Direct,Pay at hotel,29
+BKG-2186,Deluxe,Direct,Flexible,142
+BKG-2187,Deluxe,Walk-in,Flexible,15
+BKG-2188,Suite,Walk-in,Flexible,91
+BKG-2189,Deluxe,Direct,Non-refundable,123
+BKG-2190,Suite,Direct,Non-refundable,91
+BKG-2191,Suite,OTA,,228
+BKG-2192,Deluxe,OTA,,23
+BKG-2193,Suite,OTA,Flexible,117
+BKG-2194,Deluxe,OTA,Pay at hotel,89
+BKG-2195,Suite,Corporate,Non-refundable,108
+BKG-2196,Suite,OTA,Flexible,139
+BKG-2197,Deluxe,Corporate,Pay at hotel,175
+BKG-2198,Suite,OTA,Pay at hotel,172
+BKG-2199,Deluxe,Corporate,Non-refundable,108
+BKG-2200,Suite,OTA,Flexible,48
+BKG-2201,Standard,Walk-in,Non-refundable,104
+BKG-2202,Deluxe,Direct,Pay at hotel,189
+BKG-2203,Deluxe,Corporate,Non-refundable,151
+BKG-2204,Deluxe,Direct,Non-refundable,82
+BKG-2205,Standard,Direct,Pay at hotel,17
+BKG-2206,Suite,Corporate,Flexible,187
+BKG-2207,Suite,OTA,Flexible,120
+BKG-2208,Suite,Corporate,Pay at hotel,88
+BKG-2209,Standard,Corporate,,65
+BKG-2210,Suite,Walk-in,Non-refundable,213
+BKG-2211,Suite,Direct,Pay at hotel,159
+BKG-2212,Standard,Direct,Non-refundable,184
+BKG-2213,Standard,Walk-in,Pay at hotel,91
+BKG-2214,Suite,Direct,Non-refundable,142
+BKG-2215,Deluxe,Direct,Flexible,141
+BKG-2216,Deluxe,Corporate,Pay at hotel,132
+BKG-2217,Standard,Direct,Flexible,76
+BKG-2218,Suite,Corporate,Flexible,205
+BKG-2219,Suite,Direct,Pay at hotel,165
+BKG-2220,Deluxe,Walk-in,Pay at hotel,21
+BKG-2221,Standard,OTA,Pay at hotel,7
+BKG-2222,Suite,Direct,Pay at hotel,114
+BKG-2223,Deluxe,Direct,Pay at hotel,42
+BKG-2224,Deluxe,OTA,Pay at hotel,233
+BKG-2225,Deluxe,Walk-in,Non-refundable,61
+BKG-2226,Suite,Direct,Non-refundable,30
+BKG-2227,Suite,Corporate,Pay at hotel,192
+BKG-2228,Suite,Corporate,Non-refundable,7
+BKG-2229,Deluxe,Walk-in,Pay at hotel,226
+BKG-2230,Standard,Walk-in,Non-refundable,38
+BKG-2231,Deluxe,OTA,Non-refundable,185
+BKG-2232,Standard,Direct,Pay at hotel,78
+BKG-2233,Deluxe,OTA,Pay at hotel,97
+BKG-2234,Suite,OTA,Flexible,165
+BKG-2235,Deluxe,Direct,Non-refundable,157
+BKG-2236,Standard,Corporate,Non-refundable,91
+BKG-2237,Suite,Walk-in,Non-refundable,37
+BKG-2238,Suite,Corporate,Flexible,55
+BKG-2239,Deluxe,Walk-in,Non-refundable,193
+BKG-2240,Deluxe,Walk-in,,20
+BKG-2241,Suite,Corporate,,114
+BKG-2242,Deluxe,Direct,Pay at hotel,195
+BKG-2243,Suite,Direct,Non-refundable,168
+BKG-2244,Deluxe,OTA,Pay at hotel,25
+BKG-2245,Suite,OTA,Pay at hotel,46
+BKG-2246,Standard,OTA,Flexible,138
+BKG-2247,Deluxe,Corporate,Non-refundable,194
+BKG-2248,Standard,OTA,Pay at hotel,32
+BKG-2249,Deluxe,Corporate,Non-refundable,118
+BKG-2250,Deluxe,Direct,Non-refundable,222
+BKG-2251,Deluxe,Corporate,Non-refundable,155
+BKG-2252,Suite,Direct,Pay at hotel,24
+BKG-2253,Deluxe,Direct,Flexible,0
+BKG-2254,Suite,Corporate,Pay at hotel,188
+BKG-2255,Suite,OTA,Non-refundable,215
+BKG-2256,Deluxe,OTA,Pay at hotel,97
+BKG-2257,Standard,Corporate,Flexible,231
+BKG-2258,Standard,Direct,Flexible,156
+BKG-2259,Suite,Walk-in,Flexible,137
+BKG-2260,Standard,Walk-in,Non-refundable,133
+BKG-2261,Standard,Walk-in,Flexible,30
+BKG-2262,Standard,Walk-in,Pay at hotel,68
+BKG-2263,Suite,Corporate,Flexible,50
+BKG-2264,Deluxe,Corporate,Non-refundable,226
+BKG-2265,Suite,Direct,Flexible,106
+BKG-2266,Suite,Direct,Non-refundable,201
+BKG-2267,Suite,OTA,Pay at hotel,175
+BKG-2268,Standard,Walk-in,Non-refundable,97
+BKG-2269,Deluxe,Direct,Pay at hotel,59
+BKG-2270,Deluxe,Direct,Non-refundable,63
+BKG-2271,Deluxe,Walk-in,Pay at hotel,101
+BKG-2272,Suite,Walk-in,,123
+BKG-2273,Suite,Walk-in,Non-refundable,151
+BKG-2274,Deluxe,Walk-in,Non-refundable,54
+BKG-2275,Standard,Direct,Flexible,113
+BKG-2276,Deluxe,Walk-in,Non-refundable,112
+BKG-2277,Standard,OTA,Flexible,89
+BKG-2278,Standard,Walk-in,Pay at hotel,61
+BKG-2279,Suite,Corporate,Non-refundable,23
+BKG-2280,Suite,OTA,Pay at hotel,56
+BKG-2281,Standard,OTA,Flexible,137
+BKG-2282,Suite,Walk-in,Pay at hotel,67
+BKG-2283,Deluxe,Direct,Flexible,93
+BKG-2284,Standard,OTA,Flexible,35
+BKG-2285,Standard,Direct,Non-refundable,195
+BKG-2286,Standard,Corporate,Non-refundable,119
+BKG-2287,Standard,Walk-in,Flexible,135
+BKG-2288,Deluxe,OTA,Non-refundable,89
+BKG-2289,Deluxe,Corporate,Pay at hotel,122
+BKG-2290,Suite,Corporate,Flexible,61
+BKG-2291,Standard,Walk-in,Non-refundable,61
+BKG-2292,Standard,OTA,Flexible,13
+BKG-2293,Standard,OTA,Pay at hotel,218
+BKG-2294,Deluxe,Direct,Non-refundable,65
+BKG-2295,Standard,Corporate,Flexible,96
+BKG-2296,Deluxe,OTA,Pay at hotel,176
+BKG-2297,Standard,OTA,Pay at hotel,192
+BKG-2298,Standard,Direct,Pay at hotel,187
+BKG-2299,Standard,Corporate,Non-refundable,196
+BKG-2300,Standard,Direct,Non-refundable,155
+BKG-2301,Suite,OTA,Non-refundable,131
+BKG-2302,Standard,OTA,Pay at hotel,135
+BKG-2303,Deluxe,Direct,Non-refundable,117
+BKG-2304,Suite,Walk-in,Non-refundable,190
+BKG-2305,Deluxe,Corporate,Flexible,30
+BKG-2306,Standard,Direct,Pay at hotel,222
+BKG-2307,Deluxe,Direct,Flexible,103
+BKG-2308,Standard,Walk-in,Non-refundable,133
+BKG-2309,Suite,OTA,Non-refundable,181
+BKG-2310,Deluxe,Walk-in,Non-refundable,57
+BKG-2311,Suite,Walk-in,Flexible,240
+BKG-2312,Standard,Walk-in,Non-refundable,6
+BKG-2313,Deluxe,Walk-in,Non-refundable,141
+BKG-2314,Deluxe,OTA,Flexible,237
+BKG-2315,Deluxe,Corporate,Non-refundable,65
+BKG-2316,Standard,Walk-in,Pay at hotel,150
+BKG-2317,Deluxe,Walk-in,Non-refundable,9
+BKG-2318,Suite,Direct,Flexible,63
+BKG-2319,Deluxe,Corporate,Non-refundable,191
+BKG-2320,Standard,OTA,Non-refundable,104
+BKG-2321,Deluxe,OTA,Flexible,123
+BKG-2322,Suite,Direct,Pay at hotel,54
+BKG-2323,Deluxe,Direct,Flexible,216
+BKG-2324,Standard,OTA,Flexible,222
+BKG-2325,Deluxe,OTA,Non-refundable,131
+BKG-2326,Standard,Direct,Pay at hotel,173
+BKG-2327,Suite,Direct,Pay at hotel,223
+BKG-2328,Suite,Corporate,Flexible,34
+BKG-2329,Suite,Walk-in,Non-refundable,79
+BKG-2330,Suite,Direct,Pay at hotel,26
+BKG-2331,Suite,Direct,Pay at hotel,175
+BKG-2332,Suite,Walk-in,Non-refundable,171
+BKG-2333,Deluxe,OTA,Non-refundable,212
+BKG-2334,Standard,Corporate,Pay at hotel,192
+BKG-2335,Suite,Walk-in,Pay at hotel,223
+BKG-2336,Standard,Corporate,Pay at hotel,204
+BKG-2337,Suite,Direct,Non-refundable,219
+BKG-2338,Deluxe,Corporate,Flexible,234
+BKG-2339,Suite,Corporate,Flexible,228
+BKG-2340,Suite,OTA,Non-refundable,76
+BKG-2341,Deluxe,OTA,Flexible,106
+BKG-2342,Standard,Walk-in,Flexible,81
+BKG-2343,Standard,Walk-in,Flexible,134
+BKG-2344,Deluxe,Direct,Non-refundable,56
+BKG-2345,Standard,Direct,Pay at hotel,88
+BKG-2346,Deluxe,Corporate,Flexible,49
+BKG-2347,Suite,OTA,Flexible,10
+BKG-2348,Deluxe,OTA,Flexible,11
+BKG-2349,Suite,Walk-in,,126
+BKG-2350,Deluxe,Walk-in,Pay at hotel,231
+BKG-2351,Standard,OTA,Flexible,48
+BKG-2352,Standard,Walk-in,Non-refundable,126
+BKG-2353,Deluxe,Direct,Flexible,237
+BKG-2354,Suite,Walk-in,Pay at hotel,192
+BKG-2355,Standard,Walk-in,Non-refundable,171
+BKG-2356,Standard,OTA,Pay at hotel,71
+BKG-2357,Deluxe,Walk-in,Non-refundable,79
+BKG-2358,Deluxe,Corporate,Pay at hotel,159
+BKG-2359,Standard,Direct,Pay at hotel,63
+BKG-2360,Deluxe,OTA,Flexible,33
+BKG-2361,Standard,Walk-in,Flexible,106
+BKG-2362,Suite,Walk-in,Non-refundable,20
+BKG-2363,Deluxe,Direct,Flexible,90
+BKG-2364,Suite,Corporate,Flexible,35
+BKG-2365,Suite,Corporate,Flexible,12
+BKG-2366,Standard,Walk-in,Pay at hotel,51
+BKG-2367,Suite,Walk-in,Pay at hotel,73
+BKG-2368,Suite,Walk-in,Flexible,173
+BKG-2369,Suite,Corporate,Flexible,160
+BKG-2370,Standard,Walk-in,Flexible,28
+BKG-2371,Deluxe,Direct,Non-refundable,218
+BKG-2372,Deluxe,OTA,Flexible,146
+BKG-2373,Suite,OTA,Non-refundable,43
+BKG-2374,Deluxe,Corporate,Flexible,81
+BKG-2375,Deluxe,Corporate,Flexible,101
+BKG-2376,Standard,OTA,Flexible,190
+BKG-2377,Standard,Corporate,Pay at hotel,6
+BKG-2378,Deluxe,OTA,Non-refundable,142
+BKG-2379,Suite,Walk-in,Pay at hotel,113
+BKG-2380,Standard,OTA,Non-refundable,76
+BKG-2381,Standard,Corporate,Non-refundable,115
+BKG-2382,Deluxe,Direct,Non-refundable,48
+BKG-2383,Suite,Walk-in,Non-refundable,216
+BKG-2384,Standard,Walk-in,Flexible,237
+BKG-2385,Standard,Corporate,Pay at hotel,53
+BKG-2386,Standard,Walk-in,Flexible,45
+BKG-2387,Standard,Walk-in,Pay at hotel,235
+BKG-2388,Suite,OTA,Flexible,154
+BKG-2389,Deluxe,OTA,Non-refundable,23
+BKG-2390,Suite,Walk-in,Flexible,83
+BKG-2391,Standard,OTA,Flexible,74
+BKG-2392,Suite,OTA,Flexible,45
+BKG-2393,Suite,Corporate,Non-refundable,100
+BKG-2394,Deluxe,Walk-in,Flexible,129
+BKG-2395,Standard,Corporate,,119
+BKG-2396,Standard,Walk-in,Non-refundable,130
+BKG-2397,Deluxe,OTA,Flexible,195
+BKG-2398,Suite,Walk-in,Pay at hotel,135
+BKG-2399,Standard,Walk-in,Non-refundable,54
+BKG-2400,Suite,OTA,Non-refundable,180
+BKG-2401,Suite,Direct,Non-refundable,57
+BKG-2402,Deluxe,OTA,Flexible,71
+BKG-2403,Standard,Walk-in,Flexible,37
+BKG-2404,Suite,Walk-in,Pay at hotel,206
+BKG-2405,Standard,Direct,Pay at hotel,200
+BKG-2406,Suite,Walk-in,Non-refundable,79
+BKG-2407,Standard,Direct,Flexible,33
+BKG-2408,Deluxe,Direct,Flexible,89
+BKG-2409,Deluxe,Corporate,Non-refundable,235
+BKG-2410,Deluxe,Walk-in,Pay at hotel,66
+BKG-2411,Standard,Direct,Pay at hotel,205
+BKG-2412,Suite,Direct,,179
+BKG-2413,Standard,OTA,Pay at hotel,184
+BKG-2414,Suite,OTA,Pay at hotel,230
+BKG-2415,Deluxe,OTA,Flexible,103
+BKG-2416,Suite,Walk-in,Pay at hotel,42
+BKG-2417,Standard,Direct,Flexible,141
+BKG-2418,Deluxe,Corporate,Non-refundable,190
+BKG-2419,Standard,Walk-in,Flexible,41
+BKG-2420,Deluxe,Direct,Flexible,236
+BKG-2421,Suite,OTA,Non-refundable,32
+BKG-2422,Deluxe,Corporate,Pay at hotel,42
+BKG-2423,Standard,OTA,Non-refundable,130
+BKG-2424,Suite,OTA,Flexible,60
+BKG-2425,Suite,Direct,Non-refundable,35
+BKG-2426,Deluxe,OTA,Non-refundable,178
+BKG-2427,Deluxe,Corporate,Flexible,53
+BKG-2428,Suite,OTA,Pay at hotel,26
+BKG-2429,Standard,Direct,Pay at hotel,88
+BKG-2430,Deluxe,OTA,Non-refundable,37
+BKG-2431,Suite,Walk-in,Non-refundable,87
+BKG-2432,Suite,OTA,Pay at hotel,4
+BKG-2433,Standard,OTA,Non-refundable,5
+BKG-2434,Standard,OTA,Pay at hotel,211
+BKG-2435,Suite,Corporate,Pay at hotel,172
+BKG-2436,Suite,Direct,Flexible,136
+BKG-2437,Standard,OTA,Non-refundable,20
+BKG-2438,Suite,OTA,Pay at hotel,122
+BKG-2439,Suite,Corporate,Flexible,77
+BKG-2440,Suite,Direct,,106
+BKG-2441,Suite,Corporate,Non-refundable,58
+BKG-2442,Deluxe,Walk-in,Flexible,165
+BKG-2443,Deluxe,Corporate,Pay at hotel,199
+BKG-2444,Standard,Direct,Non-refundable,141
+BKG-2445,Suite,Walk-in,Pay at hotel,227
+BKG-2446,Suite,Corporate,Pay at hotel,46
+BKG-2447,Suite,Corporate,Pay at hotel,140
+BKG-2448,Suite,Direct,Flexible,196
+BKG-2449,Standard,Direct,Pay at hotel,162
+BKG-2450,Deluxe,Corporate,Flexible,211
+BKG-2451,Suite,Corporate,Non-refundable,55
+BKG-2452,Deluxe,Corporate,Flexible,99
+BKG-2453,Deluxe,Walk-in,Pay at hotel,63
+BKG-2454,Suite,OTA,Non-refundable,108
+BKG-2455,Standard,Walk-in,Non-refundable,100
+BKG-2456,Suite,OTA,Non-refundable,29
+BKG-2457,Standard,Corporate,Pay at hotel,200
+BKG-2458,Standard,OTA,Non-refundable,201
+BKG-2459,Deluxe,OTA,Flexible,208
+BKG-2460,Deluxe,Walk-in,,238
+BKG-2461,Standard,Walk-in,Flexible,70
+BKG-2462,Standard,Walk-in,Pay at hotel,224
+BKG-2463,Suite,Corporate,Pay at hotel,108
+BKG-2464,Suite,Direct,Non-refundable,159
+BKG-2465,Deluxe,OTA,Pay at hotel,161
+BKG-2466,Standard,Direct,Pay at hotel,0
+BKG-2467,Suite,Corporate,Flexible,173
+BKG-2468,Standard,Walk-in,Non-refundable,95
+BKG-2469,Suite,Walk-in,Pay at hotel,71
+BKG-2470,Suite,OTA,Non-refundable,207
+BKG-2471,Standard,OTA,Pay at hotel,5
+BKG-2472,Deluxe,Direct,Pay at hotel,19
+BKG-2473,Standard,Direct,Flexible,2
+BKG-2474,Deluxe,OTA,Non-refundable,203
+BKG-2475,Suite,OTA,Flexible,224
+BKG-2476,Standard,Corporate,Non-refundable,100
+BKG-2477,Standard,Direct,Pay at hotel,31
+BKG-2478,Standard,Corporate,Non-refundable,186
+BKG-2479,Standard,Corporate,Pay at hotel,94
+BKG-2480,Suite,Direct,Non-refundable,7
+BKG-2481,Deluxe,Walk-in,Non-refundable,23
+BKG-2482,Standard,OTA,Non-refundable,71
+BKG-2483,Deluxe,Walk-in,Non-refundable,42
+BKG-2484,Standard,Direct,Pay at hotel,201
+BKG-2485,Suite,Walk-in,Flexible,121
+BKG-2486,Standard,Corporate,Flexible,208
+BKG-2487,Standard,Corporate,Non-refundable,103
+BKG-2488,Suite,Corporate,Pay at hotel,192
+BKG-2489,Standard,Direct,Pay at hotel,101
+BKG-2490,Standard,Walk-in,Pay at hotel,230
+BKG-2491,Standard,Walk-in,Flexible,53
+BKG-2492,Deluxe,Direct,Pay at hotel,118
+BKG-2493,Deluxe,Walk-in,Non-refundable,107
+BKG-2494,Standard,Corporate,Pay at hotel,106
+BKG-2495,Standard,OTA,Flexible,176
+BKG-2496,Standard,Walk-in,Pay at hotel,29
+BKG-2497,Suite,Walk-in,Flexible,1
+BKG-2498,Suite,Walk-in,Pay at hotel,104
+BKG-2499,Standard,Corporate,Pay at hotel,98
+BKG-2500,Deluxe,Corporate,Flexible,102
+BKG-2501,Suite,Direct,Flexible,187
+BKG-2502,Standard,Walk-in,Non-refundable,103
+BKG-2503,Suite,Walk-in,Flexible,178
+BKG-2504,Deluxe,Direct,Non-refundable,166
+BKG-2505,Standard,Direct,,162
+BKG-2506,Suite,Direct,Non-refundable,80
+BKG-2507,Standard,OTA,Non-refundable,92
+BKG-2508,Standard,Corporate,Non-refundable,188
+BKG-2509,Suite,OTA,Non-refundable,48
+BKG-2510,Suite,Walk-in,Pay at hotel,54
+BKG-2511,Suite,Corporate,Non-refundable,13
+BKG-2512,Deluxe,OTA,Flexible,61
+BKG-2513,Deluxe,OTA,Flexible,36
+BKG-2514,Suite,Walk-in,Non-refundable,160
+BKG-2515,Standard,Walk-in,Pay at hotel,84
+BKG-2516,Deluxe,Walk-in,Flexible,155
+BKG-2517,Standard,Walk-in,Flexible,0
+BKG-2518,Deluxe,OTA,Non-refundable,39
+BKG-2519,Standard,OTA,Flexible,129
+BKG-2520,Deluxe,Corporate,Non-refundable,60
+BKG-2521,Deluxe,Corporate,Pay at hotel,197
+BKG-2522,Suite,OTA,Non-refundable,59
+BKG-2523,Standard,Walk-in,Non-refundable,22
+BKG-2524,Standard,Corporate,Flexible,134
+BKG-2525,Deluxe,Direct,Flexible,190
+BKG-2526,Standard,Direct,Pay at hotel,238
+BKG-2527,Standard,Direct,Non-refundable,71
+BKG-2528,Suite,Corporate,Non-refundable,182
+BKG-2529,Standard,Direct,Flexible,229
+BKG-2530,Standard,Direct,Flexible,94
+BKG-2531,Suite,Corporate,Flexible,169
+BKG-2532,Deluxe,Corporate,Pay at hotel,40
+BKG-2533,Suite,Walk-in,Pay at hotel,83
+BKG-2534,Suite,Direct,Flexible,2
+BKG-2535,Suite,Walk-in,Pay at hotel,120
+BKG-2536,Standard,Direct,Pay at hotel,195
+BKG-2537,Deluxe,Direct,Flexible,205
+BKG-2538,Suite,Corporate,Non-refundable,154
+BKG-2539,Suite,Direct,Pay at hotel,137
+BKG-2540,Deluxe,Corporate,Pay at hotel,203
+BKG-2541,Deluxe,OTA,Pay at hotel,119
+BKG-2542,Suite,OTA,,146
+BKG-2543,Standard,Direct,Flexible,94
+BKG-2544,Suite,Corporate,Flexible,178
+BKG-2545,Suite,OTA,Non-refundable,159
+BKG-2546,Suite,Direct,Non-refundable,109
+BKG-2547,Deluxe,OTA,Flexible,68
+BKG-2548,Suite,OTA,Pay at hotel,84
+BKG-2549,Standard,Direct,Pay at hotel,169
+BKG-2550,Suite,Direct,Flexible,227
+BKG-2551,Standard,Corporate,Flexible,199
+BKG-2552,Suite,Walk-in,Pay at hotel,201
+BKG-2553,Suite,Walk-in,Non-refundable,8
+BKG-2554,Suite,OTA,Pay at hotel,98
+BKG-2555,Deluxe,Direct,Pay at hotel,27
+BKG-2556,Suite,Walk-in,Flexible,41
+BKG-2557,Deluxe,OTA,Pay at hotel,177
+BKG-2558,Standard,OTA,,8
+BKG-2559,Suite,Walk-in,Non-refundable,60
+BKG-2560,Suite,Walk-in,Flexible,5
+BKG-2561,Suite,Walk-in,Flexible,216
+BKG-2562,Standard,Walk-in,Flexible,104
+BKG-2563,Standard,Corporate,Pay at hotel,166
+BKG-2564,Deluxe,OTA,Flexible,97
+BKG-2565,Suite,OTA,Flexible,136
+BKG-2566,Standard,Direct,Flexible,229
+BKG-2567,Deluxe,Direct,Flexible,192
+BKG-2568,Suite,OTA,Pay at hotel,237
+BKG-2569,Deluxe,Direct,Non-refundable,0
+BKG-2570,Standard,Direct,Pay at hotel,147
+BKG-2571,Suite,Walk-in,Flexible,57
+BKG-2572,Suite,Direct,Flexible,200
+BKG-2573,Standard,Walk-in,Pay at hotel,80
+BKG-2574,Deluxe,OTA,Non-refundable,35
+BKG-2575,Deluxe,Walk-in,Flexible,93
+BKG-2576,Suite,Corporate,Flexible,230
+BKG-2577,Suite,OTA,Non-refundable,75
+BKG-2578,Standard,Direct,Pay at hotel,19
+BKG-2579,Deluxe,OTA,Pay at hotel,38
+BKG-2580,Deluxe,Walk-in,Pay at hotel,220
+BKG-2581,Deluxe,Walk-in,Pay at hotel,240
+BKG-2582,Suite,OTA,Non-refundable,111
+BKG-2583,Suite,OTA,,24
+BKG-2584,Suite,Corporate,Pay at hotel,165
+BKG-2585,Standard,Corporate,Pay at hotel,116
+BKG-2586,Deluxe,Corporate,Pay at hotel,0
+BKG-2587,Standard,Direct,Flexible,55
+BKG-2588,Standard,Walk-in,Non-refundable,102
+BKG-2589,Deluxe,Direct,Pay at hotel,31
+BKG-2590,Suite,Walk-in,Flexible,76
+BKG-2591,Standard,OTA,Pay at hotel,102
+BKG-2592,Deluxe,Corporate,Flexible,142
+BKG-2593,Standard,Walk-in,Non-refundable,128
+BKG-2594,Standard,OTA,Pay at hotel,239
+BKG-2595,Deluxe,Corporate,Flexible,178
+BKG-2596,Suite,Direct,Flexible,156
+BKG-2597,Deluxe,OTA,Non-refundable,225
+BKG-2598,Standard,Corporate,Pay at hotel,53
+BKG-2599,Standard,Walk-in,Pay at hotel,115
+BKG-2600,Standard,Direct,,97
+BKG-2601,Suite,Walk-in,Pay at hotel,205
+BKG-2602,Deluxe,OTA,Flexible,55
+BKG-2603,Standard,Corporate,Pay at hotel,163
+BKG-2604,Deluxe,OTA,Non-refundable,24
+BKG-2605,Deluxe,Corporate,Pay at hotel,215
+BKG-2606,Suite,OTA,Pay at hotel,73
+BKG-2607,Deluxe,Corporate,Flexible,9
+BKG-2608,Standard,Corporate,Flexible,211
+BKG-2609,Deluxe,Corporate,Flexible,160
+BKG-2610,Standard,Walk-in,Non-refundable,195
+BKG-2611,Suite,Walk-in,,12
+BKG-2612,Suite,Corporate,Pay at hotel,68
+BKG-2613,Deluxe,OTA,Pay at hotel,91
+BKG-2614,Standard,OTA,Flexible,131
+BKG-2615,Deluxe,OTA,Flexible,30
+BKG-2616,Standard,OTA,Pay at hotel,78
+BKG-2617,Suite,Walk-in,Pay at hotel,139
+BKG-2618,Deluxe,Direct,Flexible,195
+BKG-2619,Deluxe,OTA,Flexible,188
+BKG-2620,Deluxe,Walk-in,Pay at hotel,173
+BKG-2621,Deluxe,Direct,Flexible,118
+BKG-2622,Deluxe,OTA,Flexible,34
+BKG-2623,Deluxe,OTA,Non-refundable,43
+BKG-2624,Standard,OTA,Non-refundable,115
+BKG-2625,Standard,Corporate,Flexible,229
+BKG-2626,Standard,Direct,Pay at hotel,237
+BKG-2627,Suite,OTA,Flexible,233
+BKG-2628,Deluxe,Direct,Pay at hotel,227
+BKG-2629,Suite,OTA,Flexible,149
+BKG-2630,Standard,Corporate,Non-refundable,1
+BKG-2631,Suite,Walk-in,Non-refundable,222
+BKG-2632,Deluxe,Walk-in,Flexible,55
+BKG-2633,Suite,Direct,Pay at hotel,85
+BKG-2634,Suite,Direct,Non-refundable,131
+BKG-2635,Standard,OTA,Non-refundable,156
+BKG-2636,Standard,Corporate,Flexible,32
+BKG-2637,Suite,Walk-in,Non-refundable,210
+BKG-2638,Standard,Corporate,Pay at hotel,107
+BKG-2639,Suite,Corporate,Pay at hotel,106
+BKG-2640,Standard,Direct,Pay at hotel,15
+BKG-2641,Deluxe,Corporate,Non-refundable,39
+BKG-2642,Suite,Walk-in,Pay at hotel,224
+BKG-2643,Suite,OTA,Flexible,92
+BKG-2644,Suite,Corporate,Non-refundable,50
+BKG-2645,Suite,Corporate,Pay at hotel,72
+BKG-2646,Suite,Walk-in,Non-refundable,219
+BKG-2647,Suite,OTA,Pay at hotel,83
+BKG-2648,Suite,Corporate,Flexible,65
+BKG-2649,Suite,Walk-in,Flexible,222
+BKG-2650,Deluxe,Walk-in,Flexible,210
+BKG-2651,Deluxe,Corporate,Flexible,176
+BKG-2652,Deluxe,Direct,Pay at hotel,206
+BKG-2653,Suite,Direct,Non-refundable,240
+BKG-2654,Standard,Direct,Non-refundable,53
+BKG-2655,Suite,Direct,Pay at hotel,147
+BKG-2656,Suite,Corporate,Non-refundable,66
+BKG-2657,Deluxe,OTA,Non-refundable,15
+BKG-2658,Standard,Direct,Flexible,206
+BKG-2659,Standard,Walk-in,Pay at hotel,165
+BKG-2660,Standard,Walk-in,Non-refundable,86
+BKG-2661,Standard,OTA,Pay at hotel,37
+BKG-2662,Deluxe,Direct,Pay at hotel,22
+BKG-2663,Deluxe,Direct,Flexible,115
+BKG-2664,Standard,Corporate,Flexible,26
+BKG-2665,Standard,Direct,Pay at hotel,195
+BKG-2666,Suite,Corporate,Flexible,133
+BKG-2667,Deluxe,Corporate,Pay at hotel,239
+BKG-2668,Suite,Corporate,Flexible,37
+BKG-2669,Suite,Walk-in,Pay at hotel,37
+BKG-2670,Suite,Walk-in,Flexible,43
+BKG-2671,Deluxe,OTA,Flexible,27
+BKG-2672,Deluxe,Direct,Pay at hotel,182
+BKG-2673,Standard,Corporate,Pay at hotel,40
+BKG-2674,Standard,Direct,Pay at hotel,215
+BKG-2675,Suite,Corporate,Flexible,22
+BKG-2676,Suite,OTA,Flexible,52
+BKG-2677,Deluxe,Direct,Non-refundable,204
+BKG-2678,Suite,Walk-in,Flexible,139
+BKG-2679,Standard,OTA,Pay at hotel,180
+BKG-2680,Suite,Walk-in,Flexible,219
+BKG-2681,Deluxe,Corporate,,80
+BKG-2682,Suite,Direct,Non-refundable,38
+BKG-2683,Deluxe,Walk-in,Pay at hotel,122
+BKG-2684,Deluxe,OTA,Pay at hotel,146
+BKG-2685,Suite,Walk-in,Pay at hotel,224
+BKG-2686,Standard,Direct,Pay at hotel,80
+BKG-2687,Suite,Corporate,Pay at hotel,66
+BKG-2688,Suite,Direct,Non-refundable,13
+BKG-2689,Standard,Direct,Flexible,22
+BKG-2690,Suite,OTA,Pay at hotel,9
+BKG-2691,Standard,Direct,Flexible,217
+BKG-2692,Suite,Direct,Flexible,177
+BKG-2693,Deluxe,Corporate,Flexible,203
+BKG-2694,Suite,OTA,Flexible,170
+BKG-2695,Suite,OTA,Flexible,210
+BKG-2696,Suite,OTA,Non-refundable,151
+BKG-2697,Standard,Direct,Pay at hotel,218
+BKG-2698,Suite,Direct,Flexible,93
+BKG-2699,Suite,Corporate,Pay at hotel,225
+BKG-2700,Standard,Direct,Pay at hotel,117
+BKG-2701,Suite,Walk-in,Non-refundable,4
+BKG-2702,Standard,OTA,Flexible,217
+BKG-2703,Deluxe,Direct,Pay at hotel,99
+BKG-2704,Deluxe,OTA,Non-refundable,10
+BKG-2705,Suite,Direct,Flexible,171
+BKG-2706,Standard,Corporate,,119
+BKG-2707,Suite,Walk-in,Non-refundable,227
+BKG-2708,Deluxe,Corporate,Flexible,113
+BKG-2709,Suite,OTA,Flexible,56
+BKG-2710,Deluxe,Walk-in,Pay at hotel,43
+BKG-2711,Suite,OTA,Flexible,147
+BKG-2712,Suite,Corporate,Pay at hotel,16
+BKG-2713,Standard,OTA,Pay at hotel,53
+BKG-2714,Suite,Corporate,Flexible,136
+BKG-2715,Suite,Direct,Pay at hotel,194
+BKG-2716,Standard,Walk-in,Non-refundable,222
+BKG-2717,Deluxe,Walk-in,Flexible,105
+BKG-2718,Deluxe,Corporate,Non-refundable,194
+BKG-2719,Standard,Direct,Non-refundable,160
+BKG-2720,Standard,Direct,Non-refundable,219
+BKG-2721,Deluxe,Corporate,Non-refundable,171
+BKG-2722,Standard,Direct,Pay at hotel,190
+BKG-2723,Standard,OTA,Non-refundable,38
+BKG-2724,Standard,OTA,Pay at hotel,77
+BKG-2725,Suite,OTA,Pay at hotel,165
+BKG-2726,Standard,OTA,,78
+BKG-2727,Suite,Walk-in,Non-refundable,44
+BKG-2728,Suite,OTA,Flexible,172
+BKG-2729,Standard,Walk-in,Flexible,98
+BKG-2730,Deluxe,OTA,Flexible,201
+BKG-2731,Deluxe,OTA,Pay at hotel,133
+BKG-2732,Standard,Walk-in,Pay at hotel,179
+BKG-2733,Deluxe,Walk-in,Non-refundable,191
+BKG-2734,Suite,Direct,Non-refundable,206
+BKG-2735,Suite,OTA,Non-refundable,102
+BKG-2736,Standard,Direct,Flexible,58
+BKG-2737,Suite,Corporate,Pay at hotel,51
+BKG-2738,Deluxe,Walk-in,Non-refundable,206
+BKG-2739,Standard,Corporate,Pay at hotel,154
+BKG-2740,Suite,Corporate,Pay at hotel,20
+BKG-2741,Suite,Corporate,Non-refundable,185
+BKG-2742,Deluxe,Direct,Non-refundable,68
+BKG-2743,Standard,Corporate,Non-refundable,30
+BKG-2744,Standard,Walk-in,,44
+BKG-2745,Deluxe,OTA,Flexible,209
+BKG-2746,Standard,Walk-in,Pay at hotel,203
+BKG-2747,Standard,Direct,Non-refundable,82
+BKG-2748,Deluxe,Corporate,Non-refundable,218
+BKG-2749,Standard,OTA,Pay at hotel,149
+BKG-2750,Suite,OTA,Flexible,61
+BKG-2751,Deluxe,Walk-in,Non-refundable,208
+BKG-2752,Deluxe,OTA,Flexible,207
+BKG-2753,Deluxe,Corporate,Non-refundable,71
+BKG-2754,Suite,Walk-in,Pay at hotel,193
+BKG-2755,Suite,OTA,Non-refundable,163
+BKG-2756,Deluxe,OTA,Flexible,53
+BKG-2757,Deluxe,Corporate,Flexible,231
+BKG-2758,Deluxe,OTA,Non-refundable,124
+BKG-2759,Deluxe,OTA,Pay at hotel,61
+BKG-2760,Deluxe,Walk-in,Pay at hotel,71
+BKG-2761,Suite,Walk-in,Flexible,187
+BKG-2762,Deluxe,Direct,Non-refundable,202
+BKG-2763,Deluxe,Corporate,Non-refundable,149
+BKG-2764,Standard,Corporate,Flexible,72
+BKG-2765,Standard,Direct,Pay at hotel,221
+BKG-2766,Deluxe,Corporate,Non-refundable,46
+BKG-2767,Suite,OTA,Non-refundable,199
+BKG-2768,Standard,Direct,Pay at hotel,129
+BKG-2769,Deluxe,Corporate,Non-refundable,28
+BKG-2770,Suite,Corporate,,239
+BKG-2771,Suite,Direct,,167
+BKG-2772,Standard,Direct,Flexible,187
+BKG-2773,Standard,Walk-in,Flexible,46
+BKG-2774,Deluxe,OTA,,67
+BKG-2775,Standard,OTA,Pay at hotel,225
+BKG-2776,Suite,Direct,Flexible,72
+BKG-2777,Standard,Corporate,Pay at hotel,3
+BKG-2778,Standard,Walk-in,Non-refundable,223
+BKG-2779,Standard,Walk-in,Non-refundable,198
+BKG-2780,Suite,OTA,Flexible,164
+BKG-2781,Standard,OTA,Non-refundable,172
+BKG-2782,Deluxe,Corporate,Flexible,51
+BKG-2783,Suite,OTA,Non-refundable,58
+BKG-2784,Standard,Walk-in,Non-refundable,118
+BKG-2785,Suite,Corporate,Pay at hotel,27
+BKG-2786,Deluxe,Walk-in,Non-refundable,45
+BKG-2787,Suite,Direct,Non-refundable,135
+BKG-2788,Deluxe,Direct,Non-refundable,46
+BKG-2789,Deluxe,Direct,Non-refundable,183
+BKG-2790,Standard,Walk-in,Non-refundable,2
+BKG-2791,Deluxe,Corporate,Non-refundable,187
+BKG-2792,Suite,Corporate,Non-refundable,3
+BKG-2793,Deluxe,Corporate,Non-refundable,81
+BKG-2794,Suite,Corporate,Non-refundable,174
+BKG-2795,Standard,Walk-in,Flexible,199
+BKG-2796,Standard,Direct,Flexible,103
+BKG-2797,Standard,Walk-in,Pay at hotel,115
+BKG-2798,Deluxe,Direct,Non-refundable,190
+BKG-2799,Deluxe,Walk-in,Non-refundable,133
+BKG-2800,Suite,Direct,Pay at hotel,164
+BKG-2801,Deluxe,OTA,Pay at hotel,178
+BKG-2802,Deluxe,Walk-in,Non-refundable,47
+BKG-2803,Deluxe,Corporate,Pay at hotel,187
+BKG-2804,Deluxe,OTA,Pay at hotel,15
+BKG-2805,Standard,Corporate,Flexible,29
+BKG-2806,Suite,Walk-in,Non-refundable,148
+BKG-2807,Deluxe,Walk-in,Non-refundable,222
+BKG-2808,Standard,Corporate,Flexible,12
+BKG-2809,Suite,Walk-in,Pay at hotel,219
+BKG-2810,Suite,Walk-in,Flexible,43
+BKG-2811,Suite,OTA,Flexible,60
+BKG-2812,Deluxe,Direct,Pay at hotel,8
+BKG-2813,Deluxe,OTA,Flexible,179
+BKG-2814,Suite,Walk-in,Non-refundable,205
+BKG-2815,Standard,OTA,Pay at hotel,87
+BKG-2816,Suite,Direct,Pay at hotel,158
+BKG-2817,Standard,Direct,Pay at hotel,92
+BKG-2818,Deluxe,Corporate,,15
+BKG-2819,Deluxe,Walk-in,Pay at hotel,0
+BKG-2820,Suite,Direct,Flexible,38
+BKG-2821,Standard,Direct,Non-refundable,192
+BKG-2822,Suite,Direct,Non-refundable,225
+BKG-2823,Suite,OTA,Flexible,203
+BKG-2824,Standard,OTA,Pay at hotel,29
+BKG-2825,Suite,Walk-in,Flexible,103
+BKG-2826,Standard,Walk-in,Flexible,2
+BKG-2827,Suite,OTA,Flexible,204
+BKG-2828,Deluxe,Direct,Pay at hotel,216
+BKG-2829,Suite,Direct,Non-refundable,121
+BKG-2830,Standard,OTA,Flexible,121
+BKG-2831,Standard,Corporate,,29
+BKG-2832,Standard,Walk-in,Flexible,160
+BKG-2833,Standard,Corporate,Pay at hotel,133
+BKG-2834,Standard,Direct,Non-refundable,171
+BKG-2835,Suite,OTA,Pay at hotel,197
+BKG-2836,Suite,Walk-in,Pay at hotel,1
+BKG-2837,Suite,Walk-in,Flexible,30
+BKG-2838,Standard,Corporate,Pay at hotel,157
+BKG-2839,Deluxe,Corporate,Pay at hotel,65
+BKG-2840,Standard,Direct,Non-refundable,77
+BKG-2841,Deluxe,Corporate,Flexible,174
+BKG-2842,Deluxe,Walk-in,Flexible,65
+BKG-2843,Standard,Direct,Flexible,151
+BKG-2844,Suite,OTA,Flexible,185
+BKG-2845,Standard,Corporate,Non-refundable,214
+BKG-2846,Suite,Walk-in,Pay at hotel,78
+BKG-2847,Standard,Direct,Pay at hotel,51
+BKG-2848,Suite,Corporate,Pay at hotel,50
+BKG-2849,Standard,Corporate,Pay at hotel,7
+BKG-2850,Deluxe,Direct,Pay at hotel,205
+BKG-2851,Deluxe,OTA,Non-refundable,129
+BKG-2852,Deluxe,OTA,Non-refundable,124
+BKG-2853,Suite,OTA,Flexible,119
+BKG-2854,Standard,Corporate,Flexible,100
+BKG-2855,Deluxe,Walk-in,Flexible,24
+BKG-2856,Standard,Walk-in,Flexible,238
+BKG-2857,Standard,Direct,Flexible,6
+BKG-2858,Standard,OTA,Non-refundable,111
+BKG-2859,Deluxe,Corporate,Flexible,88
+BKG-2860,Suite,OTA,Non-refundable,28
+BKG-2861,Suite,Corporate,Flexible,199
+BKG-2862,Suite,OTA,Flexible,32
+BKG-2863,Standard,Walk-in,Flexible,136
+BKG-2864,Suite,Corporate,Non-refundable,204
+BKG-2865,Standard,Corporate,Non-refundable,235
+BKG-2866,Suite,Corporate,Non-refundable,113
+BKG-2867,Deluxe,Direct,Non-refundable,138
+BKG-2868,Suite,Walk-in,Flexible,37
+BKG-2869,Deluxe,Corporate,Pay at hotel,189
+BKG-2870,Standard,Direct,Non-refundable,119
+BKG-2871,Deluxe,OTA,,237
+BKG-2872,Standard,Direct,Pay at hotel,156
+BKG-2873,Suite,Direct,Flexible,121
+BKG-2874,Standard,OTA,Non-refundable,146
+BKG-2875,Deluxe,Walk-in,Flexible,74
+BKG-2876,Deluxe,Direct,Pay at hotel,105
+BKG-2877,Standard,Corporate,Non-refundable,77
+BKG-2878,Suite,OTA,Non-refundable,73
+BKG-2879,Standard,Corporate,Flexible,212
+BKG-2880,Standard,Walk-in,Pay at hotel,208
+BKG-2881,Deluxe,Corporate,Pay at hotel,35
+BKG-2882,Suite,OTA,Flexible,77
+BKG-2883,Suite,Walk-in,Flexible,25
+BKG-2884,Standard,OTA,Pay at hotel,234
+BKG-2885,Deluxe,Direct,Pay at hotel,23
+BKG-2886,Standard,OTA,Pay at hotel,181
+BKG-2887,Suite,OTA,Pay at hotel,58
+BKG-2888,Suite,Walk-in,Non-refundable,31
+BKG-2889,Suite,Corporate,Non-refundable,216
+BKG-2890,Deluxe,OTA,Flexible,176
+BKG-2891,Deluxe,Corporate,Flexible,153
+BKG-2892,Standard,Corporate,Flexible,108
+BKG-2893,Deluxe,OTA,Non-refundable,92
+BKG-2894,Suite,Corporate,Flexible,159
+BKG-2895,Suite,Direct,Pay at hotel,49
+BKG-2896,Standard,Corporate,Non-refundable,7
+BKG-2897,Deluxe,Direct,Flexible,196
+BKG-2898,Standard,Corporate,Pay at hotel,138
+BKG-2899,Deluxe,Corporate,Flexible,54
+BKG-2900,Deluxe,Walk-in,Non-refundable,144
+BKG-2901,Deluxe,Direct,Pay at hotel,79
+BKG-2902,Deluxe,Corporate,Flexible,0
+BKG-2903,Deluxe,Walk-in,Pay at hotel,110
+BKG-2904,Standard,OTA,Non-refundable,160
+BKG-2905,Standard,OTA,Pay at hotel,46
+BKG-2906,Suite,Walk-in,Non-refundable,203
+BKG-2907,Deluxe,Corporate,Pay at hotel,144
+BKG-2908,Suite,OTA,Flexible,10
+BKG-2909,Suite,Corporate,Non-refundable,40
+BKG-2910,Deluxe,Corporate,Non-refundable,201
+BKG-2911,Deluxe,OTA,Pay at hotel,40
+BKG-2912,Suite,Direct,Pay at hotel,78
+BKG-2913,Suite,Walk-in,Non-refundable,63
+BKG-2914,Deluxe,Direct,Flexible,173
+BKG-2915,Deluxe,OTA,Pay at hotel,163
+BKG-2916,Standard,Walk-in,Pay at hotel,174
+BKG-2917,Standard,Walk-in,Non-refundable,126
+BKG-2918,Standard,Direct,Flexible,216
+BKG-2919,Deluxe,Direct,Pay at hotel,239
+BKG-2920,Suite,Walk-in,Pay at hotel,189
+BKG-2921,Suite,Walk-in,Pay at hotel,152
+BKG-2922,Standard,Corporate,Flexible,211
+BKG-2923,Deluxe,Corporate,Non-refundable,170
+BKG-2924,Deluxe,Corporate,Flexible,96
+BKG-2925,Standard,Corporate,Non-refundable,36
+BKG-2926,Standard,Corporate,Pay at hotel,85
+BKG-2927,Deluxe,Direct,Flexible,131
+BKG-2928,Deluxe,Walk-in,Flexible,132
+BKG-2929,Standard,Direct,Pay at hotel,5
+BKG-2930,Deluxe,OTA,Non-refundable,126
+BKG-2931,Standard,Corporate,Pay at hotel,227
+BKG-2932,Deluxe,Walk-in,Non-refundable,83
+BKG-2933,Suite,Corporate,Non-refundable,35
+BKG-2934,Deluxe,Walk-in,Non-refundable,70
+BKG-2935,Suite,Corporate,Flexible,215
+BKG-2936,Suite,OTA,Pay at hotel,85
+BKG-2937,Suite,Direct,Pay at hotel,131
+BKG-2938,Standard,OTA,Non-refundable,239
+BKG-2939,Deluxe,Walk-in,Non-refundable,41
+BKG-2940,Suite,Walk-in,Flexible,26
+BKG-2941,Suite,Walk-in,Pay at hotel,39
+BKG-2942,Standard,Direct,Non-refundable,115
+BKG-2943,Standard,Direct,Pay at hotel,59
+BKG-2944,Standard,Direct,Non-refundable,68
+BKG-2945,Deluxe,OTA,,61
+BKG-2946,Deluxe,Corporate,Pay at hotel,109
+BKG-2947,Deluxe,Corporate,Pay at hotel,101
+BKG-2948,Deluxe,OTA,Non-refundable,155
+BKG-2949,Deluxe,OTA,Non-refundable,66
+BKG-2950,Suite,Direct,,13
+BKG-2951,Suite,Corporate,Non-refundable,121
+BKG-2952,Standard,Direct,Flexible,66
+BKG-2953,Standard,Direct,Non-refundable,103
+BKG-2954,Deluxe,Direct,Non-refundable,56
+BKG-2955,Deluxe,Walk-in,Non-refundable,58
+BKG-2956,Deluxe,Walk-in,Pay at hotel,211
+BKG-2957,Suite,Walk-in,Non-refundable,39
+BKG-2958,Deluxe,Corporate,Pay at hotel,14
+BKG-2959,Standard,Corporate,Pay at hotel,70
+BKG-2960,Standard,Walk-in,Flexible,240
+BKG-2961,Deluxe,Direct,Pay at hotel,213
+BKG-2962,Deluxe,Corporate,Non-refundable,216
+BKG-2963,Deluxe,OTA,Pay at hotel,177
+BKG-2964,Deluxe,Walk-in,Pay at hotel,178
+BKG-2965,Deluxe,Walk-in,Pay at hotel,238
+BKG-2966,Standard,Direct,Pay at hotel,80
+BKG-2967,Suite,Walk-in,Flexible,101
+BKG-2968,Deluxe,Direct,Flexible,129
+BKG-2969,Suite,OTA,Pay at hotel,97
+BKG-2970,Standard,Direct,Non-refundable,203
+BKG-2971,Deluxe,Walk-in,Flexible,69
+BKG-2972,Standard,Walk-in,Flexible,74
+BKG-2973,Deluxe,Direct,Pay at hotel,141
+BKG-2974,Standard,Walk-in,Non-refundable,88
+BKG-2975,Deluxe,Direct,Non-refundable,5
+BKG-2976,Deluxe,Corporate,Non-refundable,234
+BKG-2977,Standard,Corporate,Non-refundable,162
+BKG-2978,Standard,Walk-in,Pay at hotel,17
+BKG-2979,Standard,Direct,Pay at hotel,77
+BKG-2980,Deluxe,Corporate,Flexible,176
+BKG-2981,Suite,Direct,Pay at hotel,93
+BKG-2982,Deluxe,Walk-in,Flexible,189
+BKG-2983,Suite,Corporate,Flexible,83
+BKG-2984,Suite,OTA,Non-refundable,102
+BKG-2985,Deluxe,Walk-in,Flexible,124
+BKG-2986,Deluxe,OTA,Flexible,23
+BKG-2987,Standard,Walk-in,Pay at hotel,155
+BKG-2988,Deluxe,OTA,Non-refundable,65
+BKG-2989,Deluxe,Direct,Flexible,48
+BKG-2990,Suite,Walk-in,Flexible,84
+BKG-2991,Deluxe,Corporate,Non-refundable,141
+BKG-2992,Deluxe,Corporate,Pay at hotel,164
+BKG-2993,Standard,Walk-in,Non-refundable,119
+BKG-2994,Deluxe,Walk-in,Flexible,202
+BKG-2995,Deluxe,Walk-in,Non-refundable,11
+BKG-2996,Suite,OTA,Flexible,73
+BKG-2997,Suite,Walk-in,Flexible,88
+BKG-2998,Standard,OTA,Pay at hotel,71
+BKG-2999,Deluxe,Direct,Pay at hotel,42
+BKG-3000,Deluxe,Direct,Pay at hotel,72
+BKG-3001,Suite,OTA,Non-refundable,105
+BKG-3002,Suite,Corporate,Non-refundable,148
+BKG-3003,Standard,Walk-in,Pay at hotel,58
+BKG-3004,Standard,Direct,Non-refundable,23
+BKG-3005,Standard,OTA,Pay at hotel,6
+BKG-3006,Suite,Direct,,137
+BKG-3007,Suite,OTA,Flexible,77
+BKG-3008,Standard,OTA,Non-refundable,99
+BKG-3009,Deluxe,Walk-in,Non-refundable,13
+BKG-3010,Standard,Corporate,Flexible,34
+BKG-3011,Suite,Corporate,Flexible,152
+BKG-3012,Suite,Direct,Flexible,228
+BKG-3013,Standard,Walk-in,Flexible,40
+BKG-3014,Deluxe,Direct,Flexible,63
+BKG-3015,Standard,Direct,Pay at hotel,215
+BKG-3016,Standard,Walk-in,Flexible,148
+BKG-3017,Standard,Corporate,Flexible,101
+BKG-3018,Suite,Direct,Pay at hotel,18
+BKG-3019,Suite,Direct,Pay at hotel,214
+BKG-3020,Deluxe,Corporate,Pay at hotel,157
+BKG-3021,Deluxe,Walk-in,Flexible,83
+BKG-3022,Standard,Walk-in,Non-refundable,124
+BKG-3023,Standard,OTA,Pay at hotel,213
+BKG-3024,Standard,OTA,Pay at hotel,156
+BKG-3025,Deluxe,OTA,Pay at hotel,190
+BKG-3026,Suite,Corporate,Pay at hotel,188
+BKG-3027,Standard,Walk-in,Pay at hotel,17
+BKG-3028,Standard,Corporate,Non-refundable,67
+BKG-3029,Deluxe,Corporate,Flexible,145
+BKG-3030,Standard,Walk-in,Pay at hotel,168
+BKG-3031,Standard,Corporate,Pay at hotel,141
+BKG-3032,Deluxe,OTA,Flexible,240
+BKG-3033,Standard,Direct,Non-refundable,227
+BKG-3034,Standard,OTA,Flexible,177
+BKG-3035,Standard,OTA,Non-refundable,151
+BKG-3036,Standard,Direct,Flexible,25
+BKG-3037,Standard,Direct,Pay at hotel,129
+BKG-3038,Suite,Direct,Flexible,158
+BKG-3039,Deluxe,OTA,Flexible,93
+BKG-3040,Suite,Corporate,Non-refundable,40
+BKG-3041,Deluxe,Corporate,Non-refundable,102
+BKG-3042,Standard,Direct,Flexible,149
+BKG-3043,Standard,Corporate,Pay at hotel,111
+BKG-3044,Standard,Direct,Non-refundable,65
+BKG-3045,Standard,Walk-in,Pay at hotel,208
+BKG-3046,Suite,Corporate,Flexible,218
+BKG-3047,Deluxe,Direct,Pay at hotel,154
+BKG-3048,Deluxe,Corporate,,190
+BKG-3049,Deluxe,Corporate,Flexible,44
+BKG-3050,Deluxe,Corporate,Non-refundable,89
+BKG-3051,Deluxe,Walk-in,Pay at hotel,84
+BKG-3052,Suite,Direct,Pay at hotel,173
+BKG-3053,Suite,Corporate,Non-refundable,103
+BKG-3054,Deluxe,OTA,Pay at hotel,10
+BKG-3055,Deluxe,Direct,Flexible,104
+BKG-3056,Deluxe,Direct,Flexible,224
+BKG-3057,Deluxe,Direct,Pay at hotel,13
+BKG-3058,Standard,Walk-in,Flexible,220
+BKG-3059,Deluxe,Corporate,Pay at hotel,167
+BKG-3060,Suite,Corporate,Non-refundable,136
+BKG-3061,Deluxe,Corporate,Pay at hotel,49
+BKG-3062,Standard,Direct,Non-refundable,207
+BKG-3063,Suite,Direct,Flexible,134
+BKG-3064,Standard,Direct,Non-refundable,139
+BKG-3065,Suite,Direct,Pay at hotel,111
+BKG-3066,Deluxe,Direct,Non-refundable,160
+BKG-3067,Standard,Corporate,Pay at hotel,214
+BKG-3068,Standard,Walk-in,Pay at hotel,150
+BKG-3069,Suite,OTA,Pay at hotel,105
+BKG-3070,Standard,Walk-in,Pay at hotel,157
+BKG-3071,Deluxe,OTA,Pay at hotel,179
+BKG-3072,Suite,Walk-in,Flexible,137
+BKG-3073,Deluxe,OTA,Non-refundable,201
+BKG-3074,Deluxe,OTA,Flexible,190
+BKG-3075,Standard,Corporate,Pay at hotel,237
+BKG-3076,Deluxe,OTA,Non-refundable,116
+BKG-3077,Deluxe,Walk-in,Non-refundable,18
+BKG-3078,Suite,OTA,Flexible,220
+BKG-3079,Deluxe,Walk-in,Non-refundable,11
+BKG-3080,Suite,Walk-in,Pay at hotel,16
+BKG-3081,Suite,Direct,Non-refundable,60
+BKG-3082,Suite,Walk-in,Pay at hotel,18
+BKG-3083,Standard,OTA,Non-refundable,116
+BKG-3084,Suite,Direct,Pay at hotel,128
+BKG-3085,Deluxe,OTA,Non-refundable,104
+BKG-3086,Suite,Direct,Flexible,111
+BKG-3087,Suite,Walk-in,Non-refundable,238
+BKG-3088,Deluxe,OTA,Non-refundable,198
+BKG-3089,Suite,OTA,Pay at hotel,150
+BKG-3090,Standard,Direct,Non-refundable,97
+BKG-3091,Suite,Walk-in,Pay at hotel,161
+BKG-3092,Suite,Direct,Non-refundable,143
+BKG-3093,Suite,OTA,Non-refundable,62
+BKG-3094,Deluxe,OTA,Pay at hotel,25
+BKG-3095,Standard,OTA,Flexible,219
+BKG-3096,Standard,Direct,Flexible,141
+BKG-3097,Suite,OTA,Non-refundable,110
+BKG-3098,Deluxe,Direct,Flexible,168
+BKG-3099,Suite,OTA,Flexible,103
+BKG-3100,Deluxe,OTA,Flexible,152
+BKG-3101,Suite,Direct,Pay at hotel,40
+BKG-3102,Suite,Walk-in,Non-refundable,87
+BKG-3103,Suite,OTA,Non-refundable,81
+BKG-3104,Suite,Direct,Non-refundable,210
+BKG-3105,Suite,Direct,Non-refundable,93
+BKG-3106,Suite,OTA,Flexible,234
+BKG-3107,Deluxe,Walk-in,Pay at hotel,30
+BKG-3108,Standard,OTA,Flexible,70
+BKG-3109,Deluxe,Corporate,Pay at hotel,192
+BKG-3110,Deluxe,Corporate,Non-refundable,57
+BKG-3111,Deluxe,Walk-in,Pay at hotel,161
+BKG-3112,Standard,Walk-in,Non-refundable,234
+BKG-3113,Standard,Direct,Pay at hotel,224
+BKG-3114,Deluxe,Walk-in,Non-refundable,6
+BKG-3115,Standard,Direct,Pay at hotel,143
+BKG-3116,Suite,Corporate,Flexible,176
+BKG-3117,Deluxe,Corporate,Flexible,35
+BKG-3118,Suite,Walk-in,Pay at hotel,62
+BKG-3119,Deluxe,OTA,Pay at hotel,28
+BKG-3120,Deluxe,OTA,Non-refundable,180
+BKG-3121,Standard,OTA,Flexible,122
+BKG-3122,Standard,OTA,Pay at hotel,199
+BKG-3123,Deluxe,Direct,Flexible,184
+BKG-3124,Deluxe,Corporate,Non-refundable,55
+BKG-3125,Standard,Walk-in,Flexible,21
+BKG-3126,Deluxe,Direct,Non-refundable,161
+BKG-3127,Suite,Corporate,Pay at hotel,35
+BKG-3128,Suite,Walk-in,Non-refundable,16
+BKG-3129,Deluxe,Walk-in,Flexible,200
+BKG-3130,Standard,Walk-in,Flexible,133
+BKG-3131,Deluxe,Direct,Non-refundable,192
+BKG-3132,Standard,Corporate,Pay at hotel,140
+BKG-3133,Deluxe,Direct,Pay at hotel,153
+BKG-3134,Deluxe,Walk-in,Non-refundable,81
