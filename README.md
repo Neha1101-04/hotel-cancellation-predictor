@@ -6,7 +6,7 @@ rule-based business recommendations and an interactive management dashboard.
 
 > The model output is a **risk estimate, not a guarantee** that a guest will cancel. Recommendations are
 > rule-based suggestions and are not proven to prevent cancellations. The app never retrains the model.
-
+## Live app : https://hotel-cancellation-predictor-au2hapwngtktotqvmuuibj.streamlit.app/
 
 ## Screenshots
 | Overview | Predictions |
